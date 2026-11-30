@@ -1,0 +1,6175 @@
+{
+ "CAR": {
+  "Toyota": [
+   {
+    "name": "Corolla",
+    "from": 1966,
+    "to": null,
+    "generations": [
+     {
+      "name": "E10",
+      "from": 1966,
+      "to": 1970
+     },
+     {
+      "name": "E20",
+      "from": 1970,
+      "to": 1974
+     },
+     {
+      "name": "E30",
+      "from": 1974,
+      "to": 1979
+     },
+     {
+      "name": "E70",
+      "from": 1979,
+      "to": 1983
+     },
+     {
+      "name": "E80",
+      "from": 1983,
+      "to": 1987
+     },
+     {
+      "name": "E90",
+      "from": 1987,
+      "to": 1992
+     },
+     {
+      "name": "E100",
+      "from": 1992,
+      "to": 1995
+     },
+     {
+      "name": "E110",
+      "from": 1995,
+      "to": 2000
+     },
+     {
+      "name": "E120",
+      "from": 2000,
+      "to": 2006
+     },
+     {
+      "name": "E140/E150",
+      "from": 2006,
+      "to": 2013
+     },
+     {
+      "name": "E170",
+      "from": 2013,
+      "to": 2019
+     },
+     {
+      "name": "E210",
+      "from": 2019,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Camry",
+    "from": 1983,
+    "to": null,
+    "generations": [
+     {
+      "name": "V10",
+      "from": 1983,
+      "to": 1986
+     },
+     {
+      "name": "V20",
+      "from": 1986,
+      "to": 1991
+     },
+     {
+      "name": "XV10",
+      "from": 1991,
+      "to": 1996
+     },
+     {
+      "name": "XV20",
+      "from": 1996,
+      "to": 2001
+     },
+     {
+      "name": "XV30",
+      "from": 2001,
+      "to": 2006
+     },
+     {
+      "name": "XV40",
+      "from": 2006,
+      "to": 2011
+     },
+     {
+      "name": "XV50",
+      "from": 2011,
+      "to": 2017
+     },
+     {
+      "name": "XV70",
+      "from": 2017,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Yaris",
+    "from": 1999,
+    "to": null,
+    "generations": [
+     {
+      "name": "XP10",
+      "from": 1999,
+      "to": 2005
+     },
+     {
+      "name": "XP90",
+      "from": 2005,
+      "to": 2011
+     },
+     {
+      "name": "XP130",
+      "from": 2011,
+      "to": 2020
+     },
+     {
+      "name": "XP210",
+      "from": 2020,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Hilux",
+    "from": 1968,
+    "to": null,
+    "generations": [
+     {
+      "name": "Gen 5",
+      "from": 1988,
+      "to": 1997
+     },
+     {
+      "name": "Gen 6",
+      "from": 1997,
+      "to": 2005
+     },
+     {
+      "name": "Gen 7",
+      "from": 2005,
+      "to": 2015
+     },
+     {
+      "name": "Gen 8",
+      "from": 2015,
+      "to": 2024
+     },
+     {
+      "name": "Gen 9",
+      "from": 2024,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "RAV4",
+    "from": 1994,
+    "to": null,
+    "generations": [
+     {
+      "name": "XA10",
+      "from": 1994,
+      "to": 2000
+     },
+     {
+      "name": "XA20",
+      "from": 2000,
+      "to": 2005
+     },
+     {
+      "name": "XA30",
+      "from": 2005,
+      "to": 2012
+     },
+     {
+      "name": "XA40",
+      "from": 2012,
+      "to": 2018
+     },
+     {
+      "name": "XA50",
+      "from": 2018,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Prius",
+    "from": 1997,
+    "to": null,
+    "generations": [
+     {
+      "name": "XW10",
+      "from": 1997,
+      "to": 2003
+     },
+     {
+      "name": "XW20",
+      "from": 2003,
+      "to": 2009
+     },
+     {
+      "name": "XW30",
+      "from": 2009,
+      "to": 2015
+     },
+     {
+      "name": "XW50",
+      "from": 2015,
+      "to": 2022
+     },
+     {
+      "name": "XW60",
+      "from": 2022,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Highlander",
+    "from": 2001,
+    "to": null,
+    "generations": [
+     {
+      "name": "XU20",
+      "from": 2001,
+      "to": 2007
+     },
+     {
+      "name": "XU40",
+      "from": 2007,
+      "to": 2013
+     },
+     {
+      "name": "XU50",
+      "from": 2013,
+      "to": 2019
+     },
+     {
+      "name": "XU70",
+      "from": 2019,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Tacoma",
+    "from": 1995,
+    "to": null,
+    "generations": [
+     {
+      "name": "1ª gen",
+      "from": 1995,
+      "to": 2004
+     },
+     {
+      "name": "2ª gen",
+      "from": 2005,
+      "to": 2015
+     },
+     {
+      "name": "3ª gen",
+      "from": 2016,
+      "to": 2023
+     },
+     {
+      "name": "4ª gen",
+      "from": 2024,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Tundra",
+    "from": 1999,
+    "to": null,
+    "generations": [
+     {
+      "name": "1ª gen",
+      "from": 1999,
+      "to": 2006
+     },
+     {
+      "name": "2ª gen",
+      "from": 2007,
+      "to": 2021
+     },
+     {
+      "name": "3ª gen",
+      "from": 2022,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Sienna",
+    "from": 1997,
+    "to": null,
+    "generations": [
+     {
+      "name": "XL10",
+      "from": 1997,
+      "to": 2003
+     },
+     {
+      "name": "XL20",
+      "from": 2004,
+      "to": 2010
+     },
+     {
+      "name": "XL30",
+      "from": 2011,
+      "to": 2020
+     },
+     {
+      "name": "XL40",
+      "from": 2021,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Land Cruiser",
+    "from": 1951,
+    "to": null,
+    "generations": [
+     {
+      "name": "J100",
+      "from": 1998,
+      "to": 2007
+     },
+     {
+      "name": "J200",
+      "from": 2008,
+      "to": 2021
+     },
+     {
+      "name": "J300",
+      "from": 2022,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "4Runner",
+    "from": 1984,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Avanza",
+    "from": 2004,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Etios",
+    "from": 2012,
+    "to": 2021,
+    "generations": []
+   },
+   {
+    "name": "Corolla Cross",
+    "from": 2021,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "C-HR",
+    "from": 2018,
+    "to": 2023,
+    "generations": []
+   },
+   {
+    "name": "Sequoia",
+    "from": 2001,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Supra",
+    "from": 1978,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "GR86",
+    "from": 2022,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "bZ4X",
+    "from": 2022,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Honda": [
+   {
+    "name": "Civic",
+    "from": 1972,
+    "to": null,
+    "generations": [
+     {
+      "name": "1ª gen",
+      "from": 1972,
+      "to": 1979
+     },
+     {
+      "name": "2ª gen",
+      "from": 1979,
+      "to": 1983
+     },
+     {
+      "name": "3ª gen",
+      "from": 1983,
+      "to": 1987
+     },
+     {
+      "name": "4ª gen",
+      "from": 1987,
+      "to": 1991
+     },
+     {
+      "name": "5ª gen",
+      "from": 1991,
+      "to": 1995
+     },
+     {
+      "name": "6ª gen",
+      "from": 1995,
+      "to": 2000
+     },
+     {
+      "name": "7ª gen",
+      "from": 2000,
+      "to": 2005
+     },
+     {
+      "name": "8ª gen",
+      "from": 2005,
+      "to": 2011
+     },
+     {
+      "name": "9ª gen",
+      "from": 2011,
+      "to": 2015
+     },
+     {
+      "name": "10ª gen",
+      "from": 2015,
+      "to": 2021
+     },
+     {
+      "name": "11ª gen",
+      "from": 2021,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Accord",
+    "from": 1976,
+    "to": null,
+    "generations": [
+     {
+      "name": "5ª gen",
+      "from": 1993,
+      "to": 1997
+     },
+     {
+      "name": "6ª gen",
+      "from": 1997,
+      "to": 2002
+     },
+     {
+      "name": "7ª gen",
+      "from": 2002,
+      "to": 2007
+     },
+     {
+      "name": "8ª gen",
+      "from": 2007,
+      "to": 2012
+     },
+     {
+      "name": "9ª gen",
+      "from": 2012,
+      "to": 2017
+     },
+     {
+      "name": "10ª gen",
+      "from": 2017,
+      "to": 2022
+     },
+     {
+      "name": "11ª gen",
+      "from": 2022,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "CR-V",
+    "from": 1995,
+    "to": null,
+    "generations": [
+     {
+      "name": "1ª gen",
+      "from": 1995,
+      "to": 2001
+     },
+     {
+      "name": "2ª gen",
+      "from": 2001,
+      "to": 2006
+     },
+     {
+      "name": "3ª gen",
+      "from": 2006,
+      "to": 2011
+     },
+     {
+      "name": "4ª gen",
+      "from": 2011,
+      "to": 2016
+     },
+     {
+      "name": "5ª gen",
+      "from": 2016,
+      "to": 2022
+     },
+     {
+      "name": "6ª gen",
+      "from": 2022,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Fit",
+    "from": 2001,
+    "to": null,
+    "generations": [
+     {
+      "name": "1ª gen",
+      "from": 2001,
+      "to": 2008
+     },
+     {
+      "name": "2ª gen",
+      "from": 2008,
+      "to": 2014
+     },
+     {
+      "name": "3ª gen",
+      "from": 2014,
+      "to": 2020
+     },
+     {
+      "name": "4ª gen",
+      "from": 2020,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "HR-V",
+    "from": 2015,
+    "to": null,
+    "generations": [
+     {
+      "name": "2ª gen",
+      "from": 2015,
+      "to": 2022
+     },
+     {
+      "name": "3ª gen",
+      "from": 2022,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Pilot",
+    "from": 2003,
+    "to": null,
+    "generations": [
+     {
+      "name": "1ª gen",
+      "from": 2003,
+      "to": 2008
+     },
+     {
+      "name": "2ª gen",
+      "from": 2009,
+      "to": 2015
+     },
+     {
+      "name": "3ª gen",
+      "from": 2016,
+      "to": 2022
+     },
+     {
+      "name": "4ª gen",
+      "from": 2023,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Integra",
+    "from": 1986,
+    "to": null,
+    "generations": [
+     {
+      "name": "1ª gen",
+      "from": 1986,
+      "to": 1989
+     },
+     {
+      "name": "2ª gen",
+      "from": 1990,
+      "to": 1993
+     },
+     {
+      "name": "3ª gen",
+      "from": 1994,
+      "to": 2001
+     },
+     {
+      "name": "4ª gen",
+      "from": 2001,
+      "to": 2006
+     },
+     {
+      "name": "5ª gen",
+      "from": 2023,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "City",
+    "from": 1996,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Odyssey",
+    "from": 1995,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "BR-V",
+    "from": 2016,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Passport",
+    "from": 1993,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Ridgeline",
+    "from": 2006,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "S2000",
+    "from": 1999,
+    "to": 2009,
+    "generations": []
+   },
+   {
+    "name": "NSX",
+    "from": 1990,
+    "to": 2022,
+    "generations": []
+   },
+   {
+    "name": "Insight",
+    "from": 1999,
+    "to": 2022,
+    "generations": []
+   }
+  ],
+  "Nissan": [
+   {
+    "name": "Sentra",
+    "from": 1982,
+    "to": null,
+    "generations": [
+     {
+      "name": "B11",
+      "from": 1982,
+      "to": 1986
+     },
+     {
+      "name": "B12",
+      "from": 1987,
+      "to": 1990
+     },
+     {
+      "name": "B13",
+      "from": 1990,
+      "to": 1995
+     },
+     {
+      "name": "B14",
+      "from": 1995,
+      "to": 2000
+     },
+     {
+      "name": "B15",
+      "from": 2000,
+      "to": 2006
+     },
+     {
+      "name": "B16",
+      "from": 2007,
+      "to": 2012
+     },
+     {
+      "name": "B17",
+      "from": 2013,
+      "to": 2019
+     },
+     {
+      "name": "B18",
+      "from": 2020,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Versa",
+    "from": 2012,
+    "to": null,
+    "generations": [
+     {
+      "name": "N17",
+      "from": 2012,
+      "to": 2019
+     },
+     {
+      "name": "N18",
+      "from": 2020,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Altima",
+    "from": 1993,
+    "to": null,
+    "generations": [
+     {
+      "name": "L31",
+      "from": 2002,
+      "to": 2006
+     },
+     {
+      "name": "L32",
+      "from": 2007,
+      "to": 2012
+     },
+     {
+      "name": "L33",
+      "from": 2013,
+      "to": 2018
+     },
+     {
+      "name": "L34",
+      "from": 2019,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "X-Trail",
+    "from": 2000,
+    "to": null,
+    "generations": [
+     {
+      "name": "T30",
+      "from": 2000,
+      "to": 2007
+     },
+     {
+      "name": "T31",
+      "from": 2007,
+      "to": 2013
+     },
+     {
+      "name": "T32",
+      "from": 2013,
+      "to": 2021
+     },
+     {
+      "name": "T33",
+      "from": 2021,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Pathfinder",
+    "from": 1986,
+    "to": null,
+    "generations": [
+     {
+      "name": "R50",
+      "from": 1996,
+      "to": 2004
+     },
+     {
+      "name": "R51",
+      "from": 2005,
+      "to": 2012
+     },
+     {
+      "name": "R52",
+      "from": 2013,
+      "to": 2021
+     },
+     {
+      "name": "R53",
+      "from": 2022,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Murano",
+    "from": 2003,
+    "to": null,
+    "generations": [
+     {
+      "name": "Z50",
+      "from": 2003,
+      "to": 2008
+     },
+     {
+      "name": "Z51",
+      "from": 2009,
+      "to": 2014
+     },
+     {
+      "name": "Z52",
+      "from": 2015,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Leaf",
+    "from": 2010,
+    "to": null,
+    "generations": [
+     {
+      "name": "ZE0",
+      "from": 2010,
+      "to": 2017
+     },
+     {
+      "name": "ZE1",
+      "from": 2018,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "March",
+    "from": 2011,
+    "to": 2024,
+    "generations": []
+   },
+   {
+    "name": "Tsuru",
+    "from": 1984,
+    "to": 2017,
+    "generations": []
+   },
+   {
+    "name": "Tiida",
+    "from": 2006,
+    "to": 2018,
+    "generations": []
+   },
+   {
+    "name": "Platina",
+    "from": 2002,
+    "to": 2010,
+    "generations": []
+   },
+   {
+    "name": "Maxima",
+    "from": 1981,
+    "to": 2023,
+    "generations": []
+   },
+   {
+    "name": "Kicks",
+    "from": 2017,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Frontier",
+    "from": 1998,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "NP300",
+    "from": 2008,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Rogue",
+    "from": 2008,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Juke",
+    "from": 2011,
+    "to": 2019,
+    "generations": []
+   },
+   {
+    "name": "350Z",
+    "from": 2003,
+    "to": 2009,
+    "generations": []
+   },
+   {
+    "name": "370Z",
+    "from": 2009,
+    "to": 2020,
+    "generations": []
+   },
+   {
+    "name": "Z",
+    "from": 2023,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "GT-R",
+    "from": 1989,
+    "to": 2024,
+    "generations": []
+   },
+   {
+    "name": "Armada",
+    "from": 2004,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Titan",
+    "from": 2004,
+    "to": 2024,
+    "generations": []
+   }
+  ],
+  "Chevrolet": [
+   {
+    "name": "Silverado",
+    "from": 1988,
+    "to": null,
+    "generations": [
+     {
+      "name": "GMT400",
+      "from": 1988,
+      "to": 1998
+     },
+     {
+      "name": "GMT800",
+      "from": 1999,
+      "to": 2006
+     },
+     {
+      "name": "GMT900",
+      "from": 2007,
+      "to": 2013
+     },
+     {
+      "name": "K2XX",
+      "from": 2014,
+      "to": 2018
+     },
+     {
+      "name": "T1XX",
+      "from": 2019,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Tahoe",
+    "from": 1995,
+    "to": null,
+    "generations": [
+     {
+      "name": "GMT400",
+      "from": 1995,
+      "to": 1999
+     },
+     {
+      "name": "GMT800",
+      "from": 2000,
+      "to": 2006
+     },
+     {
+      "name": "GMT900",
+      "from": 2007,
+      "to": 2014
+     },
+     {
+      "name": "K2XX",
+      "from": 2015,
+      "to": 2020
+     },
+     {
+      "name": "T1XX",
+      "from": 2021,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Suburban",
+    "from": 1935,
+    "to": null,
+    "generations": [
+     {
+      "name": "GMT400",
+      "from": 1992,
+      "to": 1999
+     },
+     {
+      "name": "GMT800",
+      "from": 2000,
+      "to": 2006
+     },
+     {
+      "name": "GMT900",
+      "from": 2007,
+      "to": 2014
+     },
+     {
+      "name": "K2XX",
+      "from": 2015,
+      "to": 2020
+     },
+     {
+      "name": "T1XX",
+      "from": 2021,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Camaro",
+    "from": 1967,
+    "to": 2024,
+    "generations": [
+     {
+      "name": "1ª gen",
+      "from": 1967,
+      "to": 1969
+     },
+     {
+      "name": "2ª gen",
+      "from": 1970,
+      "to": 1981
+     },
+     {
+      "name": "3ª gen",
+      "from": 1982,
+      "to": 1992
+     },
+     {
+      "name": "4ª gen",
+      "from": 1993,
+      "to": 2002
+     },
+     {
+      "name": "5ª gen",
+      "from": 2010,
+      "to": 2015
+     },
+     {
+      "name": "6ª gen",
+      "from": 2016,
+      "to": 2024
+     }
+    ]
+   },
+   {
+    "name": "Corvette",
+    "from": 1953,
+    "to": null,
+    "generations": [
+     {
+      "name": "C1",
+      "from": 1953,
+      "to": 1962
+     },
+     {
+      "name": "C2",
+      "from": 1963,
+      "to": 1967
+     },
+     {
+      "name": "C3",
+      "from": 1968,
+      "to": 1982
+     },
+     {
+      "name": "C4",
+      "from": 1984,
+      "to": 1996
+     },
+     {
+      "name": "C5",
+      "from": 1997,
+      "to": 2004
+     },
+     {
+      "name": "C6",
+      "from": 2005,
+      "to": 2013
+     },
+     {
+      "name": "C7",
+      "from": 2014,
+      "to": 2019
+     },
+     {
+      "name": "C8",
+      "from": 2020,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Equinox",
+    "from": 2005,
+    "to": null,
+    "generations": [
+     {
+      "name": "1ª gen",
+      "from": 2005,
+      "to": 2009
+     },
+     {
+      "name": "2ª gen",
+      "from": 2010,
+      "to": 2017
+     },
+     {
+      "name": "3ª gen",
+      "from": 2018,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Aveo",
+    "from": 2004,
+    "to": 2023,
+    "generations": []
+   },
+   {
+    "name": "Spark",
+    "from": 1998,
+    "to": 2022,
+    "generations": []
+   },
+   {
+    "name": "Chevy",
+    "from": 1994,
+    "to": 2012,
+    "generations": []
+   },
+   {
+    "name": "Sonic",
+    "from": 2012,
+    "to": 2020,
+    "generations": []
+   },
+   {
+    "name": "Cavalier",
+    "from": 1982,
+    "to": 2005,
+    "generations": []
+   },
+   {
+    "name": "Onix",
+    "from": 2012,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Cruze",
+    "from": 2009,
+    "to": 2023,
+    "generations": []
+   },
+   {
+    "name": "Malibu",
+    "from": 1964,
+    "to": 2024,
+    "generations": []
+   },
+   {
+    "name": "Trax",
+    "from": 2013,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Groove",
+    "from": 2021,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Captiva",
+    "from": 2008,
+    "to": 2018,
+    "generations": []
+   },
+   {
+    "name": "Blazer",
+    "from": 1969,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Colorado",
+    "from": 2004,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Express",
+    "from": 1996,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Bolt EV",
+    "from": 2017,
+    "to": 2023,
+    "generations": []
+   }
+  ],
+  "Ford": [
+   {
+    "name": "Fiesta",
+    "from": 1976,
+    "to": 2023,
+    "generations": [
+     {
+      "name": "Mk6",
+      "from": 2002,
+      "to": 2008
+     },
+     {
+      "name": "Mk7",
+      "from": 2008,
+      "to": 2017
+     },
+     {
+      "name": "Mk8",
+      "from": 2017,
+      "to": 2023
+     }
+    ]
+   },
+   {
+    "name": "Focus",
+    "from": 1998,
+    "to": 2025,
+    "generations": [
+     {
+      "name": "Mk1",
+      "from": 1998,
+      "to": 2004
+     },
+     {
+      "name": "Mk2",
+      "from": 2004,
+      "to": 2011
+     },
+     {
+      "name": "Mk3",
+      "from": 2011,
+      "to": 2018
+     },
+     {
+      "name": "Mk4",
+      "from": 2018,
+      "to": 2025
+     }
+    ]
+   },
+   {
+    "name": "Fusion",
+    "from": 2006,
+    "to": 2020,
+    "generations": [
+     {
+      "name": "Mk1",
+      "from": 2006,
+      "to": 2012
+     },
+     {
+      "name": "Mk2",
+      "from": 2013,
+      "to": 2020
+     }
+    ]
+   },
+   {
+    "name": "Mustang",
+    "from": 1964,
+    "to": null,
+    "generations": [
+     {
+      "name": "1ª gen",
+      "from": 1964,
+      "to": 1973
+     },
+     {
+      "name": "Mustang II",
+      "from": 1974,
+      "to": 1978
+     },
+     {
+      "name": "Fox",
+      "from": 1979,
+      "to": 1993
+     },
+     {
+      "name": "SN95",
+      "from": 1994,
+      "to": 2004
+     },
+     {
+      "name": "S197",
+      "from": 2005,
+      "to": 2014
+     },
+     {
+      "name": "S550",
+      "from": 2015,
+      "to": 2023
+     },
+     {
+      "name": "S650",
+      "from": 2024,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "F-150",
+    "from": 1975,
+    "to": null,
+    "generations": [
+     {
+      "name": "Gen 9",
+      "from": 1992,
+      "to": 1996
+     },
+     {
+      "name": "Gen 10",
+      "from": 1997,
+      "to": 2003
+     },
+     {
+      "name": "Gen 11",
+      "from": 2004,
+      "to": 2008
+     },
+     {
+      "name": "Gen 12",
+      "from": 2009,
+      "to": 2014
+     },
+     {
+      "name": "Gen 13",
+      "from": 2015,
+      "to": 2020
+     },
+     {
+      "name": "Gen 14",
+      "from": 2021,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Escape",
+    "from": 2001,
+    "to": 2025,
+    "generations": [
+     {
+      "name": "1ª gen",
+      "from": 2001,
+      "to": 2007
+     },
+     {
+      "name": "2ª gen",
+      "from": 2008,
+      "to": 2012
+     },
+     {
+      "name": "3ª gen",
+      "from": 2013,
+      "to": 2019
+     },
+     {
+      "name": "4ª gen",
+      "from": 2020,
+      "to": 2025
+     }
+    ]
+   },
+   {
+    "name": "Explorer",
+    "from": 1991,
+    "to": null,
+    "generations": [
+     {
+      "name": "1ª gen",
+      "from": 1991,
+      "to": 1994
+     },
+     {
+      "name": "2ª gen",
+      "from": 1995,
+      "to": 2001
+     },
+     {
+      "name": "3ª gen",
+      "from": 2002,
+      "to": 2005
+     },
+     {
+      "name": "4ª gen",
+      "from": 2006,
+      "to": 2010
+     },
+     {
+      "name": "5ª gen",
+      "from": 2011,
+      "to": 2019
+     },
+     {
+      "name": "6ª gen",
+      "from": 2020,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Ranger",
+    "from": 1983,
+    "to": null,
+    "generations": [
+     {
+      "name": "1ª gen EE.UU.",
+      "from": 1983,
+      "to": 2011
+     },
+     {
+      "name": "T6",
+      "from": 2011,
+      "to": 2022
+     },
+     {
+      "name": "P703",
+      "from": 2023,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Bronco",
+    "from": 1966,
+    "to": null,
+    "generations": [
+     {
+      "name": "Clásica",
+      "from": 1966,
+      "to": 1996
+     },
+     {
+      "name": "6ª gen",
+      "from": 2021,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Edge",
+    "from": 2007,
+    "to": 2024,
+    "generations": [
+     {
+      "name": "1ª gen",
+      "from": 2007,
+      "to": 2014
+     },
+     {
+      "name": "2ª gen",
+      "from": 2015,
+      "to": 2024
+     }
+    ]
+   },
+   {
+    "name": "Expedition",
+    "from": 1997,
+    "to": null,
+    "generations": [
+     {
+      "name": "1ª gen",
+      "from": 1997,
+      "to": 2002
+     },
+     {
+      "name": "2ª gen",
+      "from": 2003,
+      "to": 2006
+     },
+     {
+      "name": "3ª gen",
+      "from": 2007,
+      "to": 2017
+     },
+     {
+      "name": "4ª gen",
+      "from": 2018,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "EcoSport",
+    "from": 2004,
+    "to": 2022,
+    "generations": []
+   },
+   {
+    "name": "Maverick",
+    "from": 2021,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Bronco Sport",
+    "from": 2021,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Mustang Mach-E",
+    "from": 2021,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Transit",
+    "from": 1965,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Taurus",
+    "from": 1986,
+    "to": 2019,
+    "generations": []
+   },
+   {
+    "name": "Territory",
+    "from": 2020,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Volkswagen": [
+   {
+    "name": "Jetta",
+    "from": 1979,
+    "to": null,
+    "generations": [
+     {
+      "name": "A1",
+      "from": 1979,
+      "to": 1984
+     },
+     {
+      "name": "A2",
+      "from": 1984,
+      "to": 1992
+     },
+     {
+      "name": "A3",
+      "from": 1992,
+      "to": 1998
+     },
+     {
+      "name": "A4",
+      "from": 1999,
+      "to": 2005
+     },
+     {
+      "name": "A5",
+      "from": 2005,
+      "to": 2010
+     },
+     {
+      "name": "A6",
+      "from": 2011,
+      "to": 2018
+     },
+     {
+      "name": "A7",
+      "from": 2019,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Golf",
+    "from": 1974,
+    "to": null,
+    "generations": [
+     {
+      "name": "Mk1",
+      "from": 1974,
+      "to": 1983
+     },
+     {
+      "name": "Mk2",
+      "from": 1983,
+      "to": 1992
+     },
+     {
+      "name": "Mk3",
+      "from": 1992,
+      "to": 1997
+     },
+     {
+      "name": "Mk4",
+      "from": 1997,
+      "to": 2003
+     },
+     {
+      "name": "Mk5",
+      "from": 2003,
+      "to": 2008
+     },
+     {
+      "name": "Mk6",
+      "from": 2008,
+      "to": 2012
+     },
+     {
+      "name": "Mk7",
+      "from": 2012,
+      "to": 2019
+     },
+     {
+      "name": "Mk8",
+      "from": 2019,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Polo",
+    "from": 1975,
+    "to": null,
+    "generations": [
+     {
+      "name": "Mk3",
+      "from": 1994,
+      "to": 2001
+     },
+     {
+      "name": "Mk4",
+      "from": 2001,
+      "to": 2009
+     },
+     {
+      "name": "Mk5",
+      "from": 2009,
+      "to": 2017
+     },
+     {
+      "name": "Mk6",
+      "from": 2017,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Tiguan",
+    "from": 2007,
+    "to": null,
+    "generations": [
+     {
+      "name": "5N",
+      "from": 2007,
+      "to": 2016
+     },
+     {
+      "name": "AD1",
+      "from": 2016,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Passat",
+    "from": 1973,
+    "to": 2023,
+    "generations": [
+     {
+      "name": "B5",
+      "from": 1996,
+      "to": 2005
+     },
+     {
+      "name": "B6",
+      "from": 2005,
+      "to": 2010
+     },
+     {
+      "name": "B7",
+      "from": 2011,
+      "to": 2014
+     },
+     {
+      "name": "B8",
+      "from": 2014,
+      "to": 2023
+     }
+    ]
+   },
+   {
+    "name": "Touareg",
+    "from": 2002,
+    "to": null,
+    "generations": [
+     {
+      "name": "7L",
+      "from": 2002,
+      "to": 2010
+     },
+     {
+      "name": "7P",
+      "from": 2010,
+      "to": 2018
+     },
+     {
+      "name": "CR",
+      "from": 2018,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Sedán (Vocho)",
+    "from": 1938,
+    "to": 2003,
+    "generations": []
+   },
+   {
+    "name": "New Beetle",
+    "from": 1998,
+    "to": 2010,
+    "generations": []
+   },
+   {
+    "name": "Beetle",
+    "from": 2011,
+    "to": 2019,
+    "generations": []
+   },
+   {
+    "name": "Vento",
+    "from": 2014,
+    "to": 2021,
+    "generations": []
+   },
+   {
+    "name": "Virtus",
+    "from": 2018,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Taos",
+    "from": 2022,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "T-Cross",
+    "from": 2019,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Nivus",
+    "from": 2020,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Gol",
+    "from": 1980,
+    "to": 2023,
+    "generations": []
+   },
+   {
+    "name": "Up!",
+    "from": 2012,
+    "to": 2023,
+    "generations": []
+   },
+   {
+    "name": "Saveiro",
+    "from": 1982,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Amarok",
+    "from": 2010,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Teramont",
+    "from": 2018,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Caddy",
+    "from": 1980,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Crafter",
+    "from": 2006,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Transporter",
+    "from": 1950,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "ID.4",
+    "from": 2020,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Mazda": [
+   {
+    "name": "Mazda3",
+    "from": 2003,
+    "to": null,
+    "generations": [
+     {
+      "name": "BK",
+      "from": 2003,
+      "to": 2009
+     },
+     {
+      "name": "BL",
+      "from": 2009,
+      "to": 2013
+     },
+     {
+      "name": "BM",
+      "from": 2013,
+      "to": 2019
+     },
+     {
+      "name": "BP",
+      "from": 2019,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Mazda2",
+    "from": 2002,
+    "to": null,
+    "generations": [
+     {
+      "name": "DY",
+      "from": 2002,
+      "to": 2007
+     },
+     {
+      "name": "DE",
+      "from": 2007,
+      "to": 2014
+     },
+     {
+      "name": "DJ",
+      "from": 2014,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Mazda6",
+    "from": 2002,
+    "to": 2024,
+    "generations": [
+     {
+      "name": "GG",
+      "from": 2002,
+      "to": 2008
+     },
+     {
+      "name": "GH",
+      "from": 2008,
+      "to": 2012
+     },
+     {
+      "name": "GJ",
+      "from": 2012,
+      "to": 2024
+     }
+    ]
+   },
+   {
+    "name": "CX-5",
+    "from": 2012,
+    "to": null,
+    "generations": [
+     {
+      "name": "KE",
+      "from": 2012,
+      "to": 2017
+     },
+     {
+      "name": "KF",
+      "from": 2017,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "CX-9",
+    "from": 2007,
+    "to": 2023,
+    "generations": [
+     {
+      "name": "TB",
+      "from": 2007,
+      "to": 2015
+     },
+     {
+      "name": "TC",
+      "from": 2016,
+      "to": 2023
+     }
+    ]
+   },
+   {
+    "name": "MX-5 Miata",
+    "from": 1989,
+    "to": null,
+    "generations": [
+     {
+      "name": "NA",
+      "from": 1989,
+      "to": 1997
+     },
+     {
+      "name": "NB",
+      "from": 1998,
+      "to": 2005
+     },
+     {
+      "name": "NC",
+      "from": 2005,
+      "to": 2015
+     },
+     {
+      "name": "ND",
+      "from": 2015,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "RX-7",
+    "from": 1978,
+    "to": 2002,
+    "generations": [
+     {
+      "name": "FB",
+      "from": 1978,
+      "to": 1985
+     },
+     {
+      "name": "FC",
+      "from": 1986,
+      "to": 1991
+     },
+     {
+      "name": "FD",
+      "from": 1992,
+      "to": 2002
+     }
+    ]
+   },
+   {
+    "name": "CX-3",
+    "from": 2016,
+    "to": 2022,
+    "generations": []
+   },
+   {
+    "name": "CX-7",
+    "from": 2007,
+    "to": 2012,
+    "generations": []
+   },
+   {
+    "name": "CX-30",
+    "from": 2019,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "CX-50",
+    "from": 2022,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "CX-90",
+    "from": 2023,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "MX-30",
+    "from": 2020,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "RX-8",
+    "from": 2003,
+    "to": 2012,
+    "generations": []
+   },
+   {
+    "name": "BT-50",
+    "from": 2007,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Hyundai": [
+   {
+    "name": "Elantra",
+    "from": 1990,
+    "to": null,
+    "generations": [
+     {
+      "name": "HD",
+      "from": 2006,
+      "to": 2010
+     },
+     {
+      "name": "MD",
+      "from": 2011,
+      "to": 2015
+     },
+     {
+      "name": "AD",
+      "from": 2016,
+      "to": 2020
+     },
+     {
+      "name": "CN7",
+      "from": 2021,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Accent",
+    "from": 1994,
+    "to": null,
+    "generations": [
+     {
+      "name": "X3",
+      "from": 1994,
+      "to": 1999
+     },
+     {
+      "name": "LC",
+      "from": 2000,
+      "to": 2005
+     },
+     {
+      "name": "MC",
+      "from": 2006,
+      "to": 2010
+     },
+     {
+      "name": "RB",
+      "from": 2011,
+      "to": 2017
+     },
+     {
+      "name": "HC",
+      "from": 2018,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Tucson",
+    "from": 2004,
+    "to": null,
+    "generations": [
+     {
+      "name": "JM",
+      "from": 2004,
+      "to": 2009
+     },
+     {
+      "name": "LM",
+      "from": 2010,
+      "to": 2015
+     },
+     {
+      "name": "TL",
+      "from": 2016,
+      "to": 2020
+     },
+     {
+      "name": "NX4",
+      "from": 2021,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Santa Fe",
+    "from": 2001,
+    "to": null,
+    "generations": [
+     {
+      "name": "SM",
+      "from": 2001,
+      "to": 2006
+     },
+     {
+      "name": "CM",
+      "from": 2007,
+      "to": 2012
+     },
+     {
+      "name": "DM",
+      "from": 2013,
+      "to": 2018
+     },
+     {
+      "name": "TM",
+      "from": 2019,
+      "to": 2023
+     },
+     {
+      "name": "MX5",
+      "from": 2024,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Sonata",
+    "from": 1985,
+    "to": null,
+    "generations": [
+     {
+      "name": "YF",
+      "from": 2010,
+      "to": 2014
+     },
+     {
+      "name": "LF",
+      "from": 2015,
+      "to": 2019
+     },
+     {
+      "name": "DN8",
+      "from": 2020,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Creta",
+    "from": 2015,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Grand i10",
+    "from": 2013,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "i10",
+    "from": 2007,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Kona",
+    "from": 2018,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Venue",
+    "from": 2020,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Palisade",
+    "from": 2019,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Santa Cruz",
+    "from": 2022,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Veloster",
+    "from": 2012,
+    "to": 2021,
+    "generations": []
+   },
+   {
+    "name": "Ioniq 5",
+    "from": 2021,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Kia": [
+   {
+    "name": "Rio",
+    "from": 2000,
+    "to": 2023,
+    "generations": [
+     {
+      "name": "UB",
+      "from": 2011,
+      "to": 2017
+     },
+     {
+      "name": "YB",
+      "from": 2017,
+      "to": 2023
+     }
+    ]
+   },
+   {
+    "name": "Forte",
+    "from": 2009,
+    "to": 2024,
+    "generations": [
+     {
+      "name": "TD",
+      "from": 2009,
+      "to": 2013
+     },
+     {
+      "name": "YD",
+      "from": 2014,
+      "to": 2018
+     },
+     {
+      "name": "BD",
+      "from": 2019,
+      "to": 2024
+     }
+    ]
+   },
+   {
+    "name": "Sportage",
+    "from": 1993,
+    "to": null,
+    "generations": [
+     {
+      "name": "SL",
+      "from": 2011,
+      "to": 2016
+     },
+     {
+      "name": "QL",
+      "from": 2016,
+      "to": 2021
+     },
+     {
+      "name": "NQ5",
+      "from": 2021,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Sorento",
+    "from": 2002,
+    "to": null,
+    "generations": [
+     {
+      "name": "BL",
+      "from": 2002,
+      "to": 2009
+     },
+     {
+      "name": "XM",
+      "from": 2009,
+      "to": 2014
+     },
+     {
+      "name": "UM",
+      "from": 2015,
+      "to": 2020
+     },
+     {
+      "name": "MQ4",
+      "from": 2021,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Soul",
+    "from": 2009,
+    "to": 2022,
+    "generations": [
+     {
+      "name": "AM",
+      "from": 2009,
+      "to": 2013
+     },
+     {
+      "name": "PS",
+      "from": 2014,
+      "to": 2019
+     },
+     {
+      "name": "SK3",
+      "from": 2020,
+      "to": 2022
+     }
+    ]
+   },
+   {
+    "name": "Carnival",
+    "from": 1998,
+    "to": null,
+    "generations": [
+     {
+      "name": "KA4",
+      "from": 2020,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Picanto",
+    "from": 2004,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Seltos",
+    "from": 2019,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Sonet",
+    "from": 2021,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Telluride",
+    "from": 2020,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Stinger",
+    "from": 2018,
+    "to": 2023,
+    "generations": []
+   },
+   {
+    "name": "Niro",
+    "from": 2017,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "K5",
+    "from": 2020,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "EV6",
+    "from": 2021,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Suzuki": [
+   {
+    "name": "Swift",
+    "from": 1983,
+    "to": null,
+    "generations": [
+     {
+      "name": "3ª gen",
+      "from": 2004,
+      "to": 2010
+     },
+     {
+      "name": "4ª gen",
+      "from": 2010,
+      "to": 2017
+     },
+     {
+      "name": "5ª gen",
+      "from": 2017,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Jimny",
+    "from": 1970,
+    "to": null,
+    "generations": [
+     {
+      "name": "JB23/33/43",
+      "from": 1998,
+      "to": 2018
+     },
+     {
+      "name": "JB64/74",
+      "from": 2018,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Vitara",
+    "from": 1988,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Grand Vitara",
+    "from": 1998,
+    "to": 2015,
+    "generations": []
+   },
+   {
+    "name": "Ertiga",
+    "from": 2012,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Ignis",
+    "from": 2000,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Baleno",
+    "from": 1995,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Celerio",
+    "from": 2008,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "S-Cross",
+    "from": 2013,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Dzire",
+    "from": 2008,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Ciaz",
+    "from": 2014,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Alto",
+    "from": 1979,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "XL7",
+    "from": 2020,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Fronx",
+    "from": 2023,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Mitsubishi": [
+   {
+    "name": "Outlander",
+    "from": 2001,
+    "to": null,
+    "generations": [
+     {
+      "name": "CU",
+      "from": 2001,
+      "to": 2006
+     },
+     {
+      "name": "CW",
+      "from": 2006,
+      "to": 2012
+     },
+     {
+      "name": "GF",
+      "from": 2012,
+      "to": 2021
+     },
+     {
+      "name": "GN",
+      "from": 2021,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Lancer",
+    "from": 1973,
+    "to": 2017,
+    "generations": []
+   },
+   {
+    "name": "L200",
+    "from": 1978,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Montero",
+    "from": 1982,
+    "to": 2021,
+    "generations": []
+   },
+   {
+    "name": "Montero Sport",
+    "from": 1996,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Mirage",
+    "from": 2012,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "ASX",
+    "from": 2010,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Eclipse",
+    "from": 1989,
+    "to": 2012,
+    "generations": []
+   },
+   {
+    "name": "Eclipse Cross",
+    "from": 2018,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Galant",
+    "from": 1969,
+    "to": 2012,
+    "generations": []
+   },
+   {
+    "name": "Xpander",
+    "from": 2017,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Subaru": [
+   {
+    "name": "Impreza",
+    "from": 1992,
+    "to": null,
+    "generations": [
+     {
+      "name": "GC",
+      "from": 1992,
+      "to": 2000
+     },
+     {
+      "name": "GD",
+      "from": 2000,
+      "to": 2007
+     },
+     {
+      "name": "GE",
+      "from": 2007,
+      "to": 2011
+     },
+     {
+      "name": "GJ",
+      "from": 2011,
+      "to": 2016
+     },
+     {
+      "name": "GK",
+      "from": 2016,
+      "to": 2023
+     },
+     {
+      "name": "GU",
+      "from": 2023,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Forester",
+    "from": 1997,
+    "to": null,
+    "generations": [
+     {
+      "name": "SF",
+      "from": 1997,
+      "to": 2002
+     },
+     {
+      "name": "SG",
+      "from": 2002,
+      "to": 2008
+     },
+     {
+      "name": "SH",
+      "from": 2008,
+      "to": 2013
+     },
+     {
+      "name": "SJ",
+      "from": 2013,
+      "to": 2018
+     },
+     {
+      "name": "SK",
+      "from": 2018,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "WRX",
+    "from": 1992,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Crosstrek",
+    "from": 2013,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Legacy",
+    "from": 1989,
+    "to": 2025,
+    "generations": []
+   },
+   {
+    "name": "Outback",
+    "from": 1994,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "BRZ",
+    "from": 2012,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Ascent",
+    "from": 2019,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Tribeca",
+    "from": 2006,
+    "to": 2014,
+    "generations": []
+   }
+  ],
+  "SEAT": [
+   {
+    "name": "Ibiza",
+    "from": 1984,
+    "to": null,
+    "generations": [
+     {
+      "name": "6K",
+      "from": 1993,
+      "to": 2002
+     },
+     {
+      "name": "6L",
+      "from": 2002,
+      "to": 2008
+     },
+     {
+      "name": "6J",
+      "from": 2008,
+      "to": 2017
+     },
+     {
+      "name": "KJ",
+      "from": 2017,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "León",
+    "from": 1999,
+    "to": null,
+    "generations": [
+     {
+      "name": "1M",
+      "from": 1999,
+      "to": 2005
+     },
+     {
+      "name": "1P",
+      "from": 2005,
+      "to": 2012
+     },
+     {
+      "name": "5F",
+      "from": 2012,
+      "to": 2020
+     },
+     {
+      "name": "KL",
+      "from": 2020,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Arona",
+    "from": 2017,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Ateca",
+    "from": 2016,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Tarraco",
+    "from": 2018,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Córdoba",
+    "from": 1993,
+    "to": 2009,
+    "generations": []
+   },
+   {
+    "name": "Toledo",
+    "from": 1991,
+    "to": 2019,
+    "generations": []
+   },
+   {
+    "name": "Altea",
+    "from": 2004,
+    "to": 2015,
+    "generations": []
+   },
+   {
+    "name": "Mii",
+    "from": 2011,
+    "to": 2021,
+    "generations": []
+   }
+  ],
+  "Renault": [
+   {
+    "name": "Clio",
+    "from": 1990,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Duster",
+    "from": 2010,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Kwid",
+    "from": 2015,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Sandero",
+    "from": 2007,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Logan",
+    "from": 2004,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Stepway",
+    "from": 2009,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Captur",
+    "from": 2013,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Megane",
+    "from": 1995,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Koleos",
+    "from": 2008,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Kangoo",
+    "from": 1997,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Oroch",
+    "from": 2015,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Arkana",
+    "from": 2021,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Twingo",
+    "from": 1992,
+    "to": 2024,
+    "generations": []
+   }
+  ],
+  "Peugeot": [
+   {
+    "name": "206",
+    "from": 1998,
+    "to": 2009,
+    "generations": []
+   },
+   {
+    "name": "207",
+    "from": 2006,
+    "to": 2014,
+    "generations": []
+   },
+   {
+    "name": "208",
+    "from": 2012,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "301",
+    "from": 2012,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "307",
+    "from": 2001,
+    "to": 2008,
+    "generations": []
+   },
+   {
+    "name": "308",
+    "from": 2007,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "407",
+    "from": 2004,
+    "to": 2011,
+    "generations": []
+   },
+   {
+    "name": "508",
+    "from": 2010,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "2008",
+    "from": 2013,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "3008",
+    "from": 2009,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "5008",
+    "from": 2009,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Partner",
+    "from": 1996,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Expert",
+    "from": 1995,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Rifter",
+    "from": 2018,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Boxer",
+    "from": 1994,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Fiat": [
+   {
+    "name": "500",
+    "from": 1957,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "500X",
+    "from": 2014,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Uno",
+    "from": 1983,
+    "to": 2021,
+    "generations": []
+   },
+   {
+    "name": "Palio",
+    "from": 1996,
+    "to": 2020,
+    "generations": []
+   },
+   {
+    "name": "Punto",
+    "from": 1993,
+    "to": 2018,
+    "generations": []
+   },
+   {
+    "name": "Mobi",
+    "from": 2016,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Argo",
+    "from": 2017,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Cronos",
+    "from": 2018,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Strada",
+    "from": 1998,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Toro",
+    "from": 2016,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Pulse",
+    "from": 2021,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Ducato",
+    "from": 1981,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Panda",
+    "from": 1980,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Tipo",
+    "from": 1988,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Freemont",
+    "from": 2011,
+    "to": 2016,
+    "generations": []
+   }
+  ],
+  "Jeep": [
+   {
+    "name": "Wrangler",
+    "from": 1987,
+    "to": null,
+    "generations": [
+     {
+      "name": "YJ",
+      "from": 1987,
+      "to": 1995
+     },
+     {
+      "name": "TJ",
+      "from": 1997,
+      "to": 2006
+     },
+     {
+      "name": "JK",
+      "from": 2007,
+      "to": 2018
+     },
+     {
+      "name": "JL",
+      "from": 2018,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Grand Cherokee",
+    "from": 1993,
+    "to": null,
+    "generations": [
+     {
+      "name": "ZJ",
+      "from": 1993,
+      "to": 1998
+     },
+     {
+      "name": "WJ",
+      "from": 1999,
+      "to": 2004
+     },
+     {
+      "name": "WK",
+      "from": 2005,
+      "to": 2010
+     },
+     {
+      "name": "WK2",
+      "from": 2011,
+      "to": 2021
+     },
+     {
+      "name": "WL",
+      "from": 2021,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Cherokee",
+    "from": 1984,
+    "to": 2023,
+    "generations": [
+     {
+      "name": "XJ",
+      "from": 1984,
+      "to": 2001
+     },
+     {
+      "name": "KJ",
+      "from": 2002,
+      "to": 2007
+     },
+     {
+      "name": "KK",
+      "from": 2008,
+      "to": 2013
+     },
+     {
+      "name": "KL",
+      "from": 2014,
+      "to": 2023
+     }
+    ]
+   },
+   {
+    "name": "Compass",
+    "from": 2007,
+    "to": null,
+    "generations": [
+     {
+      "name": "MK",
+      "from": 2007,
+      "to": 2016
+     },
+     {
+      "name": "MP",
+      "from": 2017,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Renegade",
+    "from": 2015,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Gladiator",
+    "from": 2020,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Patriot",
+    "from": 2007,
+    "to": 2017,
+    "generations": []
+   },
+   {
+    "name": "Commander",
+    "from": 2006,
+    "to": 2010,
+    "generations": []
+   },
+   {
+    "name": "Liberty",
+    "from": 2002,
+    "to": 2012,
+    "generations": []
+   },
+   {
+    "name": "Wagoneer",
+    "from": 2022,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Dodge": [
+   {
+    "name": "Charger",
+    "from": 1966,
+    "to": 2023,
+    "generations": [
+     {
+      "name": "LX",
+      "from": 2006,
+      "to": 2010
+     },
+     {
+      "name": "LD",
+      "from": 2011,
+      "to": 2023
+     }
+    ]
+   },
+   {
+    "name": "Challenger",
+    "from": 1970,
+    "to": 2023,
+    "generations": [
+     {
+      "name": "1ª gen",
+      "from": 1970,
+      "to": 1974
+     },
+     {
+      "name": "LC",
+      "from": 2008,
+      "to": 2023
+     }
+    ]
+   },
+   {
+    "name": "Durango",
+    "from": 1998,
+    "to": null,
+    "generations": [
+     {
+      "name": "1ª gen",
+      "from": 1998,
+      "to": 2003
+     },
+     {
+      "name": "2ª gen",
+      "from": 2004,
+      "to": 2009
+     },
+     {
+      "name": "3ª gen",
+      "from": 2011,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Journey",
+    "from": 2009,
+    "to": 2020,
+    "generations": []
+   },
+   {
+    "name": "Attitude",
+    "from": 2006,
+    "to": 2023,
+    "generations": []
+   },
+   {
+    "name": "Neon",
+    "from": 1995,
+    "to": 2005,
+    "generations": []
+   },
+   {
+    "name": "Dart",
+    "from": 2013,
+    "to": 2016,
+    "generations": []
+   },
+   {
+    "name": "Caliber",
+    "from": 2007,
+    "to": 2012,
+    "generations": []
+   },
+   {
+    "name": "Stratus",
+    "from": 1995,
+    "to": 2006,
+    "generations": []
+   },
+   {
+    "name": "Avenger",
+    "from": 2008,
+    "to": 2014,
+    "generations": []
+   },
+   {
+    "name": "Nitro",
+    "from": 2007,
+    "to": 2012,
+    "generations": []
+   },
+   {
+    "name": "Grand Caravan",
+    "from": 1984,
+    "to": 2020,
+    "generations": []
+   },
+   {
+    "name": "Viper",
+    "from": 1992,
+    "to": 2017,
+    "generations": []
+   }
+  ],
+  "RAM": [
+   {
+    "name": "1500",
+    "from": 2009,
+    "to": null,
+    "generations": [
+     {
+      "name": "4ª gen",
+      "from": 2009,
+      "to": 2018
+     },
+     {
+      "name": "5ª gen",
+      "from": 2019,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "2500",
+    "from": 2010,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "3500",
+    "from": 2010,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "700",
+    "from": 2020,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "ProMaster",
+    "from": 2014,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "ProMaster Rapid",
+    "from": 2021,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Chrysler": [
+   {
+    "name": "300",
+    "from": 2005,
+    "to": 2023,
+    "generations": [
+     {
+      "name": "LX",
+      "from": 2005,
+      "to": 2010
+     },
+     {
+      "name": "LD",
+      "from": 2011,
+      "to": 2023
+     }
+    ]
+   },
+   {
+    "name": "Pacifica",
+    "from": 2004,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Town & Country",
+    "from": 1990,
+    "to": 2016,
+    "generations": []
+   },
+   {
+    "name": "PT Cruiser",
+    "from": 2000,
+    "to": 2010,
+    "generations": []
+   },
+   {
+    "name": "Voyager",
+    "from": 1984,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Sebring",
+    "from": 1995,
+    "to": 2010,
+    "generations": []
+   }
+  ],
+  "BMW": [
+   {
+    "name": "Serie 3",
+    "from": 1975,
+    "to": null,
+    "generations": [
+     {
+      "name": "E21",
+      "from": 1975,
+      "to": 1983
+     },
+     {
+      "name": "E30",
+      "from": 1982,
+      "to": 1994
+     },
+     {
+      "name": "E36",
+      "from": 1990,
+      "to": 2000
+     },
+     {
+      "name": "E46",
+      "from": 1998,
+      "to": 2006
+     },
+     {
+      "name": "E90",
+      "from": 2005,
+      "to": 2013
+     },
+     {
+      "name": "F30",
+      "from": 2012,
+      "to": 2019
+     },
+     {
+      "name": "G20",
+      "from": 2019,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Serie 5",
+    "from": 1972,
+    "to": null,
+    "generations": [
+     {
+      "name": "E28",
+      "from": 1981,
+      "to": 1988
+     },
+     {
+      "name": "E34",
+      "from": 1988,
+      "to": 1996
+     },
+     {
+      "name": "E39",
+      "from": 1995,
+      "to": 2003
+     },
+     {
+      "name": "E60",
+      "from": 2003,
+      "to": 2010
+     },
+     {
+      "name": "F10",
+      "from": 2010,
+      "to": 2017
+     },
+     {
+      "name": "G30",
+      "from": 2017,
+      "to": 2023
+     },
+     {
+      "name": "G60",
+      "from": 2023,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Serie 1",
+    "from": 2004,
+    "to": null,
+    "generations": [
+     {
+      "name": "E87",
+      "from": 2004,
+      "to": 2013
+     },
+     {
+      "name": "F20",
+      "from": 2011,
+      "to": 2019
+     },
+     {
+      "name": "F40",
+      "from": 2019,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "X1",
+    "from": 2009,
+    "to": null,
+    "generations": [
+     {
+      "name": "E84",
+      "from": 2009,
+      "to": 2015
+     },
+     {
+      "name": "F48",
+      "from": 2015,
+      "to": 2022
+     },
+     {
+      "name": "U11",
+      "from": 2022,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "X3",
+    "from": 2003,
+    "to": null,
+    "generations": [
+     {
+      "name": "E83",
+      "from": 2003,
+      "to": 2010
+     },
+     {
+      "name": "F25",
+      "from": 2010,
+      "to": 2017
+     },
+     {
+      "name": "G01",
+      "from": 2017,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "X5",
+    "from": 1999,
+    "to": null,
+    "generations": [
+     {
+      "name": "E53",
+      "from": 1999,
+      "to": 2006
+     },
+     {
+      "name": "E70",
+      "from": 2006,
+      "to": 2013
+     },
+     {
+      "name": "F15",
+      "from": 2013,
+      "to": 2018
+     },
+     {
+      "name": "G05",
+      "from": 2018,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Z4",
+    "from": 2002,
+    "to": null,
+    "generations": [
+     {
+      "name": "E85",
+      "from": 2002,
+      "to": 2008
+     },
+     {
+      "name": "E89",
+      "from": 2009,
+      "to": 2016
+     },
+     {
+      "name": "G29",
+      "from": 2018,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Serie 7",
+    "from": 1977,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Serie 4",
+    "from": 2013,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Serie 2",
+    "from": 2014,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "X6",
+    "from": 2008,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "X7",
+    "from": 2019,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "M3",
+    "from": 1986,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "i3",
+    "from": 2013,
+    "to": 2022,
+    "generations": []
+   },
+   {
+    "name": "iX",
+    "from": 2021,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Mercedes-Benz": [
+   {
+    "name": "Clase C",
+    "from": 1993,
+    "to": null,
+    "generations": [
+     {
+      "name": "W202",
+      "from": 1993,
+      "to": 2000
+     },
+     {
+      "name": "W203",
+      "from": 2000,
+      "to": 2007
+     },
+     {
+      "name": "W204",
+      "from": 2007,
+      "to": 2014
+     },
+     {
+      "name": "W205",
+      "from": 2014,
+      "to": 2021
+     },
+     {
+      "name": "W206",
+      "from": 2021,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Clase E",
+    "from": 1984,
+    "to": null,
+    "generations": [
+     {
+      "name": "W124",
+      "from": 1984,
+      "to": 1997
+     },
+     {
+      "name": "W210",
+      "from": 1995,
+      "to": 2002
+     },
+     {
+      "name": "W211",
+      "from": 2002,
+      "to": 2009
+     },
+     {
+      "name": "W212",
+      "from": 2009,
+      "to": 2016
+     },
+     {
+      "name": "W213",
+      "from": 2016,
+      "to": 2023
+     },
+     {
+      "name": "W214",
+      "from": 2023,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Clase A",
+    "from": 1997,
+    "to": null,
+    "generations": [
+     {
+      "name": "W168",
+      "from": 1997,
+      "to": 2004
+     },
+     {
+      "name": "W169",
+      "from": 2004,
+      "to": 2012
+     },
+     {
+      "name": "W176",
+      "from": 2012,
+      "to": 2018
+     },
+     {
+      "name": "W177",
+      "from": 2018,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Clase S",
+    "from": 1991,
+    "to": null,
+    "generations": [
+     {
+      "name": "W140",
+      "from": 1991,
+      "to": 1998
+     },
+     {
+      "name": "W220",
+      "from": 1998,
+      "to": 2005
+     },
+     {
+      "name": "W221",
+      "from": 2005,
+      "to": 2013
+     },
+     {
+      "name": "W222",
+      "from": 2013,
+      "to": 2020
+     },
+     {
+      "name": "W223",
+      "from": 2020,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "GLC",
+    "from": 2015,
+    "to": null,
+    "generations": [
+     {
+      "name": "X253",
+      "from": 2015,
+      "to": 2022
+     },
+     {
+      "name": "X254",
+      "from": 2022,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "GLE",
+    "from": 2015,
+    "to": null,
+    "generations": [
+     {
+      "name": "W166",
+      "from": 2015,
+      "to": 2019
+     },
+     {
+      "name": "V167",
+      "from": 2019,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "GLA",
+    "from": 2014,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "GLB",
+    "from": 2020,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "CLA",
+    "from": 2013,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Clase G",
+    "from": 1979,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Sprinter",
+    "from": 1995,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "SLK / SLC",
+    "from": 1996,
+    "to": 2020,
+    "generations": []
+   },
+   {
+    "name": "AMG GT",
+    "from": 2015,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Audi": [
+   {
+    "name": "A3",
+    "from": 1996,
+    "to": null,
+    "generations": [
+     {
+      "name": "8L",
+      "from": 1996,
+      "to": 2003
+     },
+     {
+      "name": "8P",
+      "from": 2003,
+      "to": 2012
+     },
+     {
+      "name": "8V",
+      "from": 2012,
+      "to": 2020
+     },
+     {
+      "name": "8Y",
+      "from": 2020,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "A4",
+    "from": 1994,
+    "to": null,
+    "generations": [
+     {
+      "name": "B5",
+      "from": 1994,
+      "to": 2001
+     },
+     {
+      "name": "B6",
+      "from": 2000,
+      "to": 2005
+     },
+     {
+      "name": "B7",
+      "from": 2004,
+      "to": 2008
+     },
+     {
+      "name": "B8",
+      "from": 2007,
+      "to": 2015
+     },
+     {
+      "name": "B9",
+      "from": 2015,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "A6",
+    "from": 1994,
+    "to": null,
+    "generations": [
+     {
+      "name": "C5",
+      "from": 1997,
+      "to": 2004
+     },
+     {
+      "name": "C6",
+      "from": 2004,
+      "to": 2011
+     },
+     {
+      "name": "C7",
+      "from": 2011,
+      "to": 2018
+     },
+     {
+      "name": "C8",
+      "from": 2018,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Q5",
+    "from": 2008,
+    "to": null,
+    "generations": [
+     {
+      "name": "8R",
+      "from": 2008,
+      "to": 2017
+     },
+     {
+      "name": "FY",
+      "from": 2017,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Q7",
+    "from": 2005,
+    "to": null,
+    "generations": [
+     {
+      "name": "4L",
+      "from": 2005,
+      "to": 2015
+     },
+     {
+      "name": "4M",
+      "from": 2015,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "A1",
+    "from": 2010,
+    "to": 2018,
+    "generations": []
+   },
+   {
+    "name": "Q2",
+    "from": 2016,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Q3",
+    "from": 2011,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Q8",
+    "from": 2018,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "TT",
+    "from": 1998,
+    "to": 2023,
+    "generations": []
+   },
+   {
+    "name": "R8",
+    "from": 2006,
+    "to": 2023,
+    "generations": []
+   },
+   {
+    "name": "e-tron",
+    "from": 2019,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Volvo": [
+   {
+    "name": "XC90",
+    "from": 2002,
+    "to": null,
+    "generations": [
+     {
+      "name": "1ª gen",
+      "from": 2002,
+      "to": 2014
+     },
+     {
+      "name": "2ª gen",
+      "from": 2015,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "XC60",
+    "from": 2008,
+    "to": null,
+    "generations": [
+     {
+      "name": "1ª gen",
+      "from": 2008,
+      "to": 2017
+     },
+     {
+      "name": "2ª gen",
+      "from": 2018,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "S60",
+    "from": 2000,
+    "to": null,
+    "generations": [
+     {
+      "name": "1ª gen",
+      "from": 2000,
+      "to": 2009
+     },
+     {
+      "name": "2ª gen",
+      "from": 2010,
+      "to": 2018
+     },
+     {
+      "name": "3ª gen",
+      "from": 2019,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "XC40",
+    "from": 2017,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "S90",
+    "from": 2016,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "V60",
+    "from": 2010,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "V40",
+    "from": 2012,
+    "to": 2019,
+    "generations": []
+   },
+   {
+    "name": "S40",
+    "from": 1995,
+    "to": 2012,
+    "generations": []
+   },
+   {
+    "name": "C30",
+    "from": 2006,
+    "to": 2013,
+    "generations": []
+   },
+   {
+    "name": "EX30",
+    "from": 2023,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Tesla": [
+   {
+    "name": "Model S",
+    "from": 2012,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Model 3",
+    "from": 2017,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Model X",
+    "from": 2015,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Model Y",
+    "from": 2020,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Roadster",
+    "from": 2008,
+    "to": 2012,
+    "generations": []
+   },
+   {
+    "name": "Cybertruck",
+    "from": 2023,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Porsche": [
+   {
+    "name": "911",
+    "from": 1964,
+    "to": null,
+    "generations": [
+     {
+      "name": "G",
+      "from": 1974,
+      "to": 1989
+     },
+     {
+      "name": "964",
+      "from": 1989,
+      "to": 1994
+     },
+     {
+      "name": "993",
+      "from": 1993,
+      "to": 1998
+     },
+     {
+      "name": "996",
+      "from": 1997,
+      "to": 2004
+     },
+     {
+      "name": "997",
+      "from": 2004,
+      "to": 2012
+     },
+     {
+      "name": "991",
+      "from": 2011,
+      "to": 2019
+     },
+     {
+      "name": "992",
+      "from": 2019,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Cayenne",
+    "from": 2002,
+    "to": null,
+    "generations": [
+     {
+      "name": "9PA",
+      "from": 2002,
+      "to": 2010
+     },
+     {
+      "name": "92A",
+      "from": 2010,
+      "to": 2017
+     },
+     {
+      "name": "9YA",
+      "from": 2018,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Panamera",
+    "from": 2009,
+    "to": null,
+    "generations": [
+     {
+      "name": "970",
+      "from": 2009,
+      "to": 2016
+     },
+     {
+      "name": "971",
+      "from": 2016,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Boxster",
+    "from": 1996,
+    "to": null,
+    "generations": [
+     {
+      "name": "986",
+      "from": 1996,
+      "to": 2004
+     },
+     {
+      "name": "987",
+      "from": 2004,
+      "to": 2012
+     },
+     {
+      "name": "981",
+      "from": 2012,
+      "to": 2016
+     },
+     {
+      "name": "982",
+      "from": 2016,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Macan",
+    "from": 2014,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Taycan",
+    "from": 2019,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Cayman",
+    "from": 2005,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Lexus": [
+   {
+    "name": "IS",
+    "from": 1998,
+    "to": null,
+    "generations": [
+     {
+      "name": "XE10",
+      "from": 1998,
+      "to": 2005
+     },
+     {
+      "name": "XE20",
+      "from": 2005,
+      "to": 2013
+     },
+     {
+      "name": "XE30",
+      "from": 2013,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "RX",
+    "from": 1998,
+    "to": null,
+    "generations": [
+     {
+      "name": "XU10",
+      "from": 1998,
+      "to": 2003
+     },
+     {
+      "name": "XU30",
+      "from": 2003,
+      "to": 2009
+     },
+     {
+      "name": "AL10",
+      "from": 2009,
+      "to": 2015
+     },
+     {
+      "name": "AL20",
+      "from": 2015,
+      "to": 2022
+     },
+     {
+      "name": "AL30",
+      "from": 2022,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "ES",
+    "from": 1989,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "NX",
+    "from": 2014,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "GX",
+    "from": 2002,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "LX",
+    "from": 1996,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "UX",
+    "from": 2018,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "LS",
+    "from": 1989,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "RC",
+    "from": 2014,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "LC",
+    "from": 2017,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Acura": [
+   {
+    "name": "MDX",
+    "from": 2001,
+    "to": null,
+    "generations": [
+     {
+      "name": "YD1",
+      "from": 2001,
+      "to": 2006
+     },
+     {
+      "name": "YD2",
+      "from": 2007,
+      "to": 2013
+     },
+     {
+      "name": "YD3",
+      "from": 2014,
+      "to": 2020
+     },
+     {
+      "name": "YD9",
+      "from": 2022,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "RDX",
+    "from": 2007,
+    "to": null,
+    "generations": [
+     {
+      "name": "TB",
+      "from": 2007,
+      "to": 2012
+     },
+     {
+      "name": "TX",
+      "from": 2013,
+      "to": 2018
+     },
+     {
+      "name": "TC",
+      "from": 2019,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "TLX",
+    "from": 2015,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "ILX",
+    "from": 2013,
+    "to": 2022,
+    "generations": []
+   },
+   {
+    "name": "TSX",
+    "from": 2003,
+    "to": 2014,
+    "generations": []
+   },
+   {
+    "name": "RSX",
+    "from": 2002,
+    "to": 2006,
+    "generations": []
+   },
+   {
+    "name": "Integra",
+    "from": 1986,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "NSX",
+    "from": 1990,
+    "to": 2022,
+    "generations": []
+   }
+  ],
+  "Land Rover": [
+   {
+    "name": "Defender",
+    "from": 1983,
+    "to": null,
+    "generations": [
+     {
+      "name": "Clásico",
+      "from": 1983,
+      "to": 2016
+     },
+     {
+      "name": "L663",
+      "from": 2020,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Range Rover",
+    "from": 1970,
+    "to": null,
+    "generations": [
+     {
+      "name": "Classic",
+      "from": 1970,
+      "to": 1996
+     },
+     {
+      "name": "P38A",
+      "from": 1994,
+      "to": 2002
+     },
+     {
+      "name": "L322",
+      "from": 2002,
+      "to": 2012
+     },
+     {
+      "name": "L405",
+      "from": 2012,
+      "to": 2021
+     },
+     {
+      "name": "L460",
+      "from": 2022,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Range Rover Sport",
+    "from": 2005,
+    "to": null,
+    "generations": [
+     {
+      "name": "L320",
+      "from": 2005,
+      "to": 2013
+     },
+     {
+      "name": "L494",
+      "from": 2013,
+      "to": 2022
+     },
+     {
+      "name": "L461",
+      "from": 2022,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Range Rover Evoque",
+    "from": 2011,
+    "to": null,
+    "generations": [
+     {
+      "name": "L538",
+      "from": 2011,
+      "to": 2018
+     },
+     {
+      "name": "L551",
+      "from": 2019,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Discovery",
+    "from": 1989,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Discovery Sport",
+    "from": 2014,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Range Rover Velar",
+    "from": 2017,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Freelander",
+    "from": 1997,
+    "to": 2014,
+    "generations": []
+   }
+  ],
+  "MINI": [
+   {
+    "name": "Cooper",
+    "from": 2001,
+    "to": null,
+    "generations": [
+     {
+      "name": "R50/R53",
+      "from": 2001,
+      "to": 2006
+     },
+     {
+      "name": "R56",
+      "from": 2006,
+      "to": 2013
+     },
+     {
+      "name": "F56",
+      "from": 2014,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Countryman",
+    "from": 2010,
+    "to": null,
+    "generations": [
+     {
+      "name": "R60",
+      "from": 2010,
+      "to": 2016
+     },
+     {
+      "name": "F60",
+      "from": 2017,
+      "to": 2023
+     },
+     {
+      "name": "U25",
+      "from": 2024,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Clubman",
+    "from": 2007,
+    "to": 2024,
+    "generations": []
+   },
+   {
+    "name": "Convertible",
+    "from": 2004,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Paceman",
+    "from": 2012,
+    "to": 2016,
+    "generations": []
+   }
+  ],
+  "Cadillac": [
+   {
+    "name": "Escalade",
+    "from": 1999,
+    "to": null,
+    "generations": [
+     {
+      "name": "GMT400",
+      "from": 1999,
+      "to": 2000
+     },
+     {
+      "name": "GMT800",
+      "from": 2002,
+      "to": 2006
+     },
+     {
+      "name": "GMT900",
+      "from": 2007,
+      "to": 2014
+     },
+     {
+      "name": "K2XX",
+      "from": 2015,
+      "to": 2020
+     },
+     {
+      "name": "T1XX",
+      "from": 2021,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "CTS",
+    "from": 2003,
+    "to": 2019,
+    "generations": []
+   },
+   {
+    "name": "ATS",
+    "from": 2013,
+    "to": 2019,
+    "generations": []
+   },
+   {
+    "name": "XT4",
+    "from": 2019,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "XT5",
+    "from": 2017,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "SRX",
+    "from": 2004,
+    "to": 2016,
+    "generations": []
+   },
+   {
+    "name": "CT4",
+    "from": 2020,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "CT5",
+    "from": 2020,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "XTS",
+    "from": 2013,
+    "to": 2019,
+    "generations": []
+   },
+   {
+    "name": "Lyriq",
+    "from": 2023,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Buick": [
+   {
+    "name": "Enclave",
+    "from": 2008,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Encore",
+    "from": 2013,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Envision",
+    "from": 2016,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Regal",
+    "from": 1973,
+    "to": 2020,
+    "generations": []
+   },
+   {
+    "name": "LaCrosse",
+    "from": 2005,
+    "to": 2019,
+    "generations": []
+   },
+   {
+    "name": "Verano",
+    "from": 2012,
+    "to": 2017,
+    "generations": []
+   },
+   {
+    "name": "Lucerne",
+    "from": 2006,
+    "to": 2011,
+    "generations": []
+   }
+  ],
+  "GMC": [
+   {
+    "name": "Sierra",
+    "from": 1988,
+    "to": null,
+    "generations": [
+     {
+      "name": "GMT400",
+      "from": 1988,
+      "to": 1998
+     },
+     {
+      "name": "GMT800",
+      "from": 1999,
+      "to": 2006
+     },
+     {
+      "name": "GMT900",
+      "from": 2007,
+      "to": 2013
+     },
+     {
+      "name": "K2XX",
+      "from": 2014,
+      "to": 2018
+     },
+     {
+      "name": "T1XX",
+      "from": 2019,
+      "to": null
+     }
+    ]
+   },
+   {
+    "name": "Yukon",
+    "from": 1992,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Terrain",
+    "from": 2010,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Acadia",
+    "from": 2007,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Canyon",
+    "from": 2004,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Savana",
+    "from": 1996,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Hummer EV",
+    "from": 2022,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Infiniti": [
+   {
+    "name": "Q50",
+    "from": 2014,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Q60",
+    "from": 2014,
+    "to": 2022,
+    "generations": []
+   },
+   {
+    "name": "Q70",
+    "from": 2015,
+    "to": 2019,
+    "generations": []
+   },
+   {
+    "name": "QX30",
+    "from": 2016,
+    "to": 2019,
+    "generations": []
+   },
+   {
+    "name": "QX50",
+    "from": 2014,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "QX55",
+    "from": 2022,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "QX60",
+    "from": 2013,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "QX80",
+    "from": 2014,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "G35",
+    "from": 2003,
+    "to": 2008,
+    "generations": []
+   },
+   {
+    "name": "G37",
+    "from": 2008,
+    "to": 2013,
+    "generations": []
+   },
+   {
+    "name": "FX35",
+    "from": 2003,
+    "to": 2013,
+    "generations": []
+   }
+  ],
+  "Jaguar": [
+   {
+    "name": "F-Pace",
+    "from": 2016,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "E-Pace",
+    "from": 2018,
+    "to": 2024,
+    "generations": []
+   },
+   {
+    "name": "XE",
+    "from": 2015,
+    "to": 2024,
+    "generations": []
+   },
+   {
+    "name": "XF",
+    "from": 2008,
+    "to": 2024,
+    "generations": [
+     {
+      "name": "X250",
+      "from": 2008,
+      "to": 2015
+     },
+     {
+      "name": "X260",
+      "from": 2016,
+      "to": 2024
+     }
+    ]
+   },
+   {
+    "name": "F-Type",
+    "from": 2013,
+    "to": 2024,
+    "generations": []
+   },
+   {
+    "name": "XJ",
+    "from": 1968,
+    "to": 2019,
+    "generations": []
+   },
+   {
+    "name": "I-Pace",
+    "from": 2018,
+    "to": 2024,
+    "generations": []
+   }
+  ],
+  "BYD": [
+   {
+    "name": "Dolphin",
+    "from": 2021,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Dolphin Mini",
+    "from": 2023,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Seal",
+    "from": 2022,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Song Plus",
+    "from": 2020,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Tang",
+    "from": 2015,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Han",
+    "from": 2020,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Atto 3",
+    "from": 2022,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Yuan Plus",
+    "from": 2021,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "MG": [
+   {
+    "name": "MG3",
+    "from": 2011,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "MG4",
+    "from": 2022,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "MG5",
+    "from": 2020,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "ZS",
+    "from": 2017,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "HS",
+    "from": 2018,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "GT",
+    "from": 2022,
+    "to": null,
+    "generations": []
+   }
+  ]
+ },
+ "MOTORCYCLE": {
+  "Honda": [
+   {
+    "name": "CB125F",
+    "from": 2015,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "CB190R",
+    "from": 2015,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "CB500F",
+    "from": 2013,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "CB650R",
+    "from": 2019,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "CBR600RR",
+    "from": 2003,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "CBR1000RR",
+    "from": 2004,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "CRF250L",
+    "from": 2012,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "CRF450R",
+    "from": 2002,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Africa Twin",
+    "from": 2016,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Gold Wing",
+    "from": 1975,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Rebel 300",
+    "from": 2017,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Rebel 500",
+    "from": 2017,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "PCX",
+    "from": 2010,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Navi",
+    "from": 2022,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Forza 300",
+    "from": 2013,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Yamaha": [
+   {
+    "name": "YZF-R1",
+    "from": 1998,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "YZF-R6",
+    "from": 1999,
+    "to": 2020,
+    "generations": []
+   },
+   {
+    "name": "YZF-R3",
+    "from": 2015,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "YZF-R15",
+    "from": 2008,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "MT-03",
+    "from": 2015,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "MT-07",
+    "from": 2014,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "MT-09",
+    "from": 2013,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "MT-10",
+    "from": 2016,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "XSR700",
+    "from": 2016,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "XSR900",
+    "from": 2016,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Ténéré 700",
+    "from": 2019,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "NMAX",
+    "from": 2015,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "XTZ 125",
+    "from": 2006,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "XTZ 250",
+    "from": 2010,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "FZ25",
+    "from": 2016,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "V-Star",
+    "from": 1998,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Kawasaki": [
+   {
+    "name": "Ninja 250",
+    "from": 2008,
+    "to": 2012,
+    "generations": []
+   },
+   {
+    "name": "Ninja 300",
+    "from": 2013,
+    "to": 2017,
+    "generations": []
+   },
+   {
+    "name": "Ninja 400",
+    "from": 2018,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Ninja 650",
+    "from": 2006,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Ninja ZX-6R",
+    "from": 1995,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Ninja ZX-10R",
+    "from": 2004,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Ninja H2",
+    "from": 2015,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Z400",
+    "from": 2019,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Z650",
+    "from": 2017,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Z900",
+    "from": 2017,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Z1000",
+    "from": 2003,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Versys 650",
+    "from": 2006,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Vulcan S",
+    "from": 2015,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "KLR650",
+    "from": 1987,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Suzuki": [
+   {
+    "name": "GSX-R600",
+    "from": 1992,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "GSX-R750",
+    "from": 1985,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "GSX-R1000",
+    "from": 2001,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "GSX-S1000",
+    "from": 2015,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Hayabusa",
+    "from": 1999,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "V-Strom 250",
+    "from": 2017,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "V-Strom 650",
+    "from": 2004,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "V-Strom 1050",
+    "from": 2020,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Katana",
+    "from": 2019,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "DR650",
+    "from": 1990,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "GN125",
+    "from": 1982,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Burgman 400",
+    "from": 1998,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Italika": [
+   {
+    "name": "FT125",
+    "from": 2009,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "FT150",
+    "from": 2010,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "DM150",
+    "from": 2011,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "DM200",
+    "from": 2013,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "125Z",
+    "from": 2012,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "250Z",
+    "from": 2017,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "WS150",
+    "from": 2019,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "RC150",
+    "from": 2019,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Vento": [
+   {
+    "name": "Nitrox",
+    "from": 2014,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Rocketman",
+    "from": 2018,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Crossmax",
+    "from": 2018,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Screamer",
+    "from": 2018,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Harley-Davidson": [
+   {
+    "name": "Sportster",
+    "from": 1957,
+    "to": 2022,
+    "generations": []
+   },
+   {
+    "name": "Iron 883",
+    "from": 2009,
+    "to": 2020,
+    "generations": []
+   },
+   {
+    "name": "Forty-Eight",
+    "from": 2010,
+    "to": 2022,
+    "generations": []
+   },
+   {
+    "name": "Street 750",
+    "from": 2014,
+    "to": 2020,
+    "generations": []
+   },
+   {
+    "name": "Nightster",
+    "from": 2022,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Fat Boy",
+    "from": 1990,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Low Rider",
+    "from": 1977,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Road King",
+    "from": 1994,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Street Glide",
+    "from": 2006,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Road Glide",
+    "from": 1998,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Softail",
+    "from": 1984,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Dyna",
+    "from": 1991,
+    "to": 2017,
+    "generations": []
+   },
+   {
+    "name": "Breakout",
+    "from": 2013,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Pan America",
+    "from": 2021,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "LiveWire",
+    "from": 2019,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "BMW Motorrad": [
+   {
+    "name": "R 1250 GS",
+    "from": 2019,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "R 1200 GS",
+    "from": 2004,
+    "to": 2018,
+    "generations": []
+   },
+   {
+    "name": "F 850 GS",
+    "from": 2018,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "F 750 GS",
+    "from": 2018,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "S 1000 RR",
+    "from": 2009,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "S 1000 XR",
+    "from": 2015,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "G 310 R",
+    "from": 2016,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "G 310 GS",
+    "from": 2017,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "R nineT",
+    "from": 2014,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "K 1600 GT",
+    "from": 2011,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Ducati": [
+   {
+    "name": "Monster",
+    "from": 1993,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Panigale V2",
+    "from": 2020,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Panigale V4",
+    "from": 2018,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "959 Panigale",
+    "from": 2016,
+    "to": 2019,
+    "generations": []
+   },
+   {
+    "name": "Streetfighter V4",
+    "from": 2020,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Multistrada",
+    "from": 2003,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Scrambler",
+    "from": 2015,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Diavel",
+    "from": 2011,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Hypermotard",
+    "from": 2007,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "SuperSport",
+    "from": 2017,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "KTM": [
+   {
+    "name": "Duke 200",
+    "from": 2012,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Duke 390",
+    "from": 2013,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "790 Duke",
+    "from": 2018,
+    "to": 2023,
+    "generations": []
+   },
+   {
+    "name": "890 Duke",
+    "from": 2020,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "1290 Super Duke R",
+    "from": 2014,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "RC 390",
+    "from": 2014,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "390 Adventure",
+    "from": 2020,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "1290 Super Adventure",
+    "from": 2015,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Triumph": [
+   {
+    "name": "Street Triple",
+    "from": 2007,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Speed Triple",
+    "from": 1994,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Bonneville T120",
+    "from": 2016,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Tiger 900",
+    "from": 2020,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Tiger Explorer",
+    "from": 2012,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Daytona 675",
+    "from": 2006,
+    "to": 2018,
+    "generations": []
+   },
+   {
+    "name": "Trident 660",
+    "from": 2021,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Speed 400",
+    "from": 2023,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Scrambler 400 X",
+    "from": 2023,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Royal Enfield": [
+   {
+    "name": "Classic 350",
+    "from": 2009,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Bullet",
+    "from": 1949,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Himalayan",
+    "from": 2016,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Meteor 350",
+    "from": 2020,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Interceptor 650",
+    "from": 2018,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Continental GT 650",
+    "from": 2018,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Hunter 350",
+    "from": 2022,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Scram 411",
+    "from": 2022,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Benelli": [
+   {
+    "name": "302S",
+    "from": 2015,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "TRK 502",
+    "from": 2017,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Leoncino 500",
+    "from": 2017,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Imperiale 400",
+    "from": 2019,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "CFMOTO": [
+   {
+    "name": "650 NK",
+    "from": 2013,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "650 MT",
+    "from": 2017,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "300 NK",
+    "from": 2022,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "700 CL-X",
+    "from": 2022,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Vespa": [
+   {
+    "name": "Primavera",
+    "from": 2013,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Sprint",
+    "from": 2014,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "GTS 300",
+    "from": 2008,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "LX 150",
+    "from": 2005,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Aprilia": [
+   {
+    "name": "RSV4",
+    "from": 2009,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Tuono V4",
+    "from": 2011,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "RS 660",
+    "from": 2020,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Tuareg 660",
+    "from": 2022,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Bajaj": [
+   {
+    "name": "Pulsar 180",
+    "from": 2001,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Pulsar 200NS",
+    "from": 2012,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Pulsar RS200",
+    "from": 2015,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Dominar 250",
+    "from": 2020,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Dominar 400",
+    "from": 2016,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "TVS": [
+   {
+    "name": "Apache RTR 160",
+    "from": 2007,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Apache RTR 200 4V",
+    "from": 2016,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Apache RR 310",
+    "from": 2017,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Ntorq 125",
+    "from": 2018,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Raider 125",
+    "from": 2021,
+    "to": null,
+    "generations": []
+   }
+  ],
+  "Hero": [
+   {
+    "name": "Xtreme 160R",
+    "from": 2020,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Xpulse 200",
+    "from": 2019,
+    "to": null,
+    "generations": []
+   },
+   {
+    "name": "Splendor",
+    "from": 1994,
+    "to": null,
+    "generations": []
+   }
+  ]
+ }
+}
