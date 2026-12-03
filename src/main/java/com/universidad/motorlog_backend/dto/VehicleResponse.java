@@ -17,4 +17,5 @@ public class VehicleResponse {
     private Integer year;
     private Integer mileage;
     private String generation; // Opcional: solo se llena cuando type = "Carro"
+    private String photoUrl;
 }

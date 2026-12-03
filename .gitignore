@@ -31,3 +31,8 @@ build/
 
 ### VS Code ###
 .vscode/
+
+*.jks
+*.keystore
+*.pem
+.env

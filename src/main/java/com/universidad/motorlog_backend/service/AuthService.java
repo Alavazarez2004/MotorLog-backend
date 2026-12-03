@@ -30,34 +30,28 @@ public class AuthService {
 
     @Transactional
     public AuthResponse register(RegisterRequest request) {
-        if (userRepository.existsByEmail(request.getEmail())) {
+        String cleanEmail = request.getEmail().trim().toLowerCase();
+        String cleanName = request.getFullName().trim();
+
+        if (!cleanName.matches("^[a-zA-Z]+( [a-zA-Z]+)*$")) {
+            throw new ResponseStatusException(
+                    HttpStatus.BAD_REQUEST,
+                    "El nombre no puede tener números, símbolos, tildes ni dobles espacios."
+            );
+        }
+
+        if (userRepository.existsByEmail(cleanEmail)) {
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "El correo ya se encuentra registrado.");
         }
 
-        String code = emailService.generateSixDigitCode();
-
         User user = User.builder()
-                .fullName(request.getFullName())
-                .email(request.getEmail())
+                .fullName(cleanName)
+                .email(cleanEmail)
                 .passwordHash(passwordEncoder.encode(request.getPassword()))
-                .verificationCode(code)
-                .codeExpiration(LocalDateTime.now().plusMinutes(10))
-                .verified(false)
+                .verified(true)
                 .build();
 
         userRepository.save(user);
-
-        System.out.println(">>> CÓDIGO DE VERIFICACIÓN PARA " + user.getEmail() + ": " + code);
-
-        try {
-            emailService.sendVerificationCode(user.getEmail(), user.getFullName(), code);
-        } catch (Exception e) {
-            e.printStackTrace();
-            throw new ResponseStatusException(
-                    HttpStatus.BAD_REQUEST,
-                    "Error al enviar correo SMTP: " + e.getMessage()
-            );
-        }
 
         String jwtToken = jwtService.generateToken(user);
         String refreshToken = jwtService.generateToken(user);
@@ -71,14 +65,16 @@ public class AuthService {
     }
 
     public AuthResponse login(AuthRequest request) {
+        String cleanEmail = request.getEmail().trim().toLowerCase();
+
         authenticationManager.authenticate(
                 new UsernamePasswordAuthenticationToken(
-                        request.getEmail(),
+                        cleanEmail,
                         request.getPassword()
                 )
         );
 
-        User user = userRepository.findByEmail(request.getEmail())
+        User user = userRepository.findByEmail(cleanEmail)
                 .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Usuario no encontrado"));
 
         String jwtToken = jwtService.generateToken(user);
@@ -92,57 +88,72 @@ public class AuthService {
                 .build();
     }
 
+    @Transactional
+    public void sendPasswordResetCode(String rawEmail) {
+        if (rawEmail == null || rawEmail.isBlank()) {
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Ingresa un correo válido.");
+        }
+
+        String cleanEmail = rawEmail.trim().toLowerCase();
+        User user = userRepository.findByEmail(cleanEmail)
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "No existe una cuenta con ese correo."));
+
+        String code = emailService.generateSixDigitCode();
+        user.setResetCode(code);
+        user.setResetCodeExpiry(LocalDateTime.now().plusMinutes(15));
+        userRepository.save(user);
+
+        System.out.println(">>> CÓDIGO DE RECUPERACIÓN PARA " + cleanEmail + ": " + code);
+
+        try {
+            emailService.sendVerificationCode(user.getEmail(), user.getFullName(), code);
+        } catch (Exception e) {
+            e.printStackTrace();
+            throw new ResponseStatusException(
+                    HttpStatus.INTERNAL_SERVER_ERROR,
+                    "No se pudo enviar el correo de recuperación: " + e.getMessage()
+            );
+        }
+    }
+
+    @Transactional
+    public void resetPassword(String rawEmail, String rawCode, String newPassword) {
+        String cleanEmail = rawEmail != null ? rawEmail.trim().toLowerCase() : "";
+        String cleanCode = rawCode != null ? rawCode.trim() : "";
+
+        if (newPassword == null || newPassword.length() < 6) {
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "La contraseña debe tener al menos 6 caracteres.");
+        }
+
+        User user = userRepository.findByEmail(cleanEmail)
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Usuario no encontrado."));
+
+        if (user.getResetCode() == null ||
+                !user.getResetCode().equals(cleanCode) ||
+                user.getResetCodeExpiry() == null ||
+                user.getResetCodeExpiry().isBefore(LocalDateTime.now())) {
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "El código es inválido o ha expirado.");
+        }
+
+        user.setPasswordHash(passwordEncoder.encode(newPassword));
+        user.setResetCode(null);
+        user.setResetCodeExpiry(null);
+        userRepository.save(user);
+    }
+
     public AuthResponse verifyEmail(VerifyEmailRequest request) {
         User user = userRepository.findByEmail(request.getEmail())
                 .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Usuario no encontrado"));
-
-        if (user.isVerified()) {
-            String token = jwtService.generateToken(user);
-            return AuthResponse.builder()
-                    .token(token)
-                    .refreshToken(token)
-                    .fullName(user.getFullName())
-                    .email(user.getEmail())
-                    .build();
-        }
-
-        if (user.getVerificationCode() == null || !user.getVerificationCode().equals(request.getCode().trim())) {
-            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "El código de verificación es incorrecto.");
-        }
-
-        if (user.getCodeExpiration() != null && LocalDateTime.now().isAfter(user.getCodeExpiration())) {
-            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "El código ha expirado. Solicita uno nuevo.");
-        }
-
-        user.setVerified(true);
-        user.setVerificationCode(null);
-        user.setCodeExpiration(null);
-        userRepository.save(user);
-
-        String jwtToken = jwtService.generateToken(user);
-        String refreshToken = jwtService.generateToken(user);
-
+        String token = jwtService.generateToken(user);
         return AuthResponse.builder()
-                .token(jwtToken)
-                .refreshToken(refreshToken)
+                .token(token)
+                .refreshToken(token)
                 .fullName(user.getFullName())
                 .email(user.getEmail())
                 .build();
     }
 
     public void resendVerificationCode(String email) {
-        User user = userRepository.findByEmail(email)
-                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Usuario no encontrado"));
-
-        if (user.isVerified()) {
-            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Esta cuenta ya está verificada.");
-        }
-
-        String newCode = emailService.generateSixDigitCode();
-        user.setVerificationCode(newCode);
-        user.setCodeExpiration(LocalDateTime.now().plusMinutes(10));
-        userRepository.save(user);
-
-        emailService.sendVerificationCode(user.getEmail(), user.getFullName(), newCode);
+        sendPasswordResetCode(email);
     }
 }

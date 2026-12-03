@@ -5,8 +5,10 @@ import com.universidad.motorlog_backend.dto.MaintenanceLogResponse;
 import com.universidad.motorlog_backend.service.MaintenanceLogService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
+import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
+import org.springframework.web.multipart.MultipartFile;
 
 import java.util.List;
 
@@ -17,7 +19,6 @@ public class MaintenanceLogController {
 
     private final MaintenanceLogService logService;
 
-    // Crear un registro asignado a un vehículo
     @PostMapping("/vehicles/{vehicleId}/logs")
     public ResponseEntity<MaintenanceLogResponse> createLog(
             @PathVariable Long vehicleId,
@@ -26,19 +27,32 @@ public class MaintenanceLogController {
         return ResponseEntity.ok(logService.createLog(vehicleId, request));
     }
 
-    // Listar bitácora de un vehículo específico
+    @PutMapping("/logs/{logId}")
+    public ResponseEntity<MaintenanceLogResponse> updateLog(
+            @PathVariable Long logId,
+            @Valid @RequestBody MaintenanceLogRequest request
+    ) {
+        return ResponseEntity.ok(logService.updateLog(logId, request));
+    }
+
+    @PostMapping(value = "/logs/{logId}/evidences", consumes = MediaType.MULTIPART_FORM_DATA_VALUE)
+    public ResponseEntity<MaintenanceLogResponse> uploadEvidence(
+            @PathVariable Long logId,
+            @RequestParam("file") MultipartFile file
+    ) {
+        return ResponseEntity.ok(logService.uploadEvidence(logId, file));
+    }
+
     @GetMapping("/vehicles/{vehicleId}/logs")
     public ResponseEntity<List<MaintenanceLogResponse>> getLogsByVehicle(@PathVariable Long vehicleId) {
         return ResponseEntity.ok(logService.getLogsByVehicle(vehicleId));
     }
 
-    // Obtener un registro por su ID
     @GetMapping("/logs/{logId}")
     public ResponseEntity<MaintenanceLogResponse> getLogById(@PathVariable Long logId) {
         return ResponseEntity.ok(logService.getLogById(logId));
     }
 
-    // Eliminar un registro
     @DeleteMapping("/logs/{logId}")
     public ResponseEntity<Void> deleteLog(@PathVariable Long logId) {
         logService.deleteLog(logId);

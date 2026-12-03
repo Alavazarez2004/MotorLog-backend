@@ -5,6 +5,7 @@ import jakarta.validation.constraints.NotNull;
 import lombok.*;
 
 import java.time.LocalDate;
+import java.util.List;
 
 @Data
 @Builder
@@ -18,11 +19,21 @@ public class MaintenanceLogRequest {
     @NotBlank(message = "El título es obligatorio")
     private String title;
 
+    @NotNull(message = "El kilometraje es obligatorio")
+    private Integer mileage;
+
     private String description;
-    private String partNumbers;   // Números de parte, marcas, proveedores
-    private String wiringDetails; // Diagramas o notas de cableado eléctrico
+    private String partNumbers;
+    private String compatibility;
+    private String provider;
+    private String wiringDetails;
     private Double cost;
+    private String mechanicName;
+    private Integer mechanicRating;
 
     @NotNull(message = "La fecha del servicio es obligatoria")
     private LocalDate date;
+
+    // Opcional al editar: conserva solo las URLs de evidencias que el usuario no eliminó
+    private List<String> keepEvidenceUrls;
 }
