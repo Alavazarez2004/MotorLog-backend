@@ -56,12 +56,12 @@ jobs:
       - name: Configurar clave SSH privada
         run: |
           mkdir -p ~/.ssh
-          echo "${{ secrets.EC2_SSH_KEY }}" > ~/.ssh/id_rsa
+          printf '%s\n' "${{ secrets.EC2_SSH_KEY }}" | tr -d '\r' > ~/.ssh/id_rsa
           chmod 600 ~/.ssh/id_rsa
-          ssh-keyscan -H "${{ secrets.EC2_HOST }}" >> ~/.ssh/known_hosts
+          ssh-keyscan -T 10 -H "${{ secrets.EC2_HOST }}" >> ~/.ssh/known_hosts || true
 
       - name: Copiar JAR a instancia EC2
-        run: scp -i ~/.ssh/id_rsa deploy-artifact/*.jar "${{ secrets.EC2_USER }}@${{ secrets.EC2_HOST }}:/home/${{ secrets.EC2_USER }}/"
+        run: scp -o StrictHostKeyChecking=no -i ~/.ssh/id_rsa deploy-artifact/*.jar "${{ secrets.EC2_USER }}@${{ secrets.EC2_HOST }}:/home/${{ secrets.EC2_USER }}/"
 
       - name: Reiniciar servicio MotorLog en EC2
         run: |
