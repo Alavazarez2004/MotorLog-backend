@@ -1,0 +1,1458 @@
+openapi: 3.0.1
+info:
+  title: MotorLog API - Gestión de Mantenimiento Vehicular
+  description: Contrato OpenAPI 3.0 del backend de MotorLog
+  contact:
+    name: Miguel Ángel Alavazarez Hernández
+    email: alavazarez2004@gmail.com
+  version: 1.0.9
+servers:
+- url: /
+  description: Servidor Actual (Automático DEV / PROD)
+tags:
+- name: Bitácoras de Mantenimiento
+  description: "Registro, consulta, edición, eliminación y carga de evidencias de\
+    \ mantenimiento"
+- name: Vehículos y Transferencias
+  description: "Gestión de vehículos, fotografías y transferencia de propiedad entre\
+    \ usuarios"
+- name: Catálogo Vehicular
+  description: "Consulta de marcas, modelos, generaciones, años y búsqueda para autos\
+    \ y motocicletas"
+- name: Sesiones de Dispositivo
+  description: "Registro, consulta y revocación de sesiones activas del usuario"
+- name: Autenticación
+  description: "Registro de usuarios, inicio de sesión JWT, verificación de correo\
+    \ y recuperación de contraseña"
+paths:
+  /api/vehicles/{id}:
+    get:
+      tags:
+      - Vehículos y Transferencias
+      summary: Obtener vehículo por ID
+      description: Consulta los detalles de un vehículo específico
+      operationId: getVehicleById
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int64
+      responses:
+        "200":
+          description: Vehículo encontrado
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/VehicleResponse'
+        "404":
+          description: Vehículo no encontrado
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/VehicleResponse'
+      security:
+      - bearerAuth: []
+    put:
+      tags:
+      - Vehículos y Transferencias
+      summary: Actualizar vehículo
+      description: Actualiza los datos de un vehículo existente
+      operationId: updateVehicle
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int64
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/VehicleRequest'
+        required: true
+      responses:
+        "200":
+          description: Vehículo actualizado
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/VehicleResponse'
+        "400":
+          description: Datos inválidos
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/VehicleResponse'
+        "404":
+          description: Vehículo no encontrado
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/VehicleResponse'
+      security:
+      - bearerAuth: []
+    delete:
+      tags:
+      - Vehículos y Transferencias
+      summary: Eliminar vehículo
+      description: Elimina un vehículo registrado por su ID
+      operationId: deleteVehicle
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int64
+      responses:
+        "204":
+          description: Vehículo eliminado
+        "404":
+          description: Vehículo no encontrado
+      security:
+      - bearerAuth: []
+  /api/logs/{logId}:
+    get:
+      tags:
+      - Bitácoras de Mantenimiento
+      summary: Obtener bitácora por ID
+      description: Consulta el detalle de una bitácora específica
+      operationId: getLogById
+      parameters:
+      - name: logId
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int64
+      responses:
+        "404":
+          description: Bitácora no encontrada
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/MaintenanceLogResponse'
+        "200":
+          description: Bitácora encontrada
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/MaintenanceLogResponse'
+      security:
+      - bearerAuth: []
+    put:
+      tags:
+      - Bitácoras de Mantenimiento
+      summary: Actualizar bitácora
+      description: Modifica una bitácora de mantenimiento existente
+      operationId: updateLog
+      parameters:
+      - name: logId
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int64
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/MaintenanceLogRequest'
+        required: true
+      responses:
+        "200":
+          description: Bitácora actualizada
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/MaintenanceLogResponse'
+        "404":
+          description: Bitácora no encontrada
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/MaintenanceLogResponse'
+        "400":
+          description: Datos inválidos
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/MaintenanceLogResponse'
+      security:
+      - bearerAuth: []
+    delete:
+      tags:
+      - Bitácoras de Mantenimiento
+      summary: Eliminar bitácora
+      description: Elimina una bitácora de mantenimiento por su ID
+      operationId: deleteLog
+      parameters:
+      - name: logId
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int64
+      responses:
+        "404":
+          description: Bitácora no encontrada
+        "204":
+          description: Bitácora eliminada
+      security:
+      - bearerAuth: []
+  /api/vehicles:
+    get:
+      tags:
+      - Vehículos y Transferencias
+      summary: Listar mis vehículos
+      description: Devuelve los vehículos registrados por el usuario actual
+      operationId: getMyVehicles
+      responses:
+        "200":
+          description: Vehículos obtenidos
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/VehicleResponse'
+      security:
+      - bearerAuth: []
+    post:
+      tags:
+      - Vehículos y Transferencias
+      summary: Registrar vehículo
+      description: Crea un nuevo vehículo o motocicleta asociado al usuario autenticado
+      operationId: createVehicle
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/VehicleRequest'
+        required: true
+      responses:
+        "200":
+          description: Vehículo creado
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/VehicleResponse'
+        "400":
+          description: Datos inválidos
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/VehicleResponse'
+      security:
+      - bearerAuth: []
+  /api/vehicles/{vehicleId}/logs:
+    get:
+      tags:
+      - Bitácoras de Mantenimiento
+      summary: Listar bitácoras por vehículo
+      description: Obtiene el historial de mantenimientos de un vehículo
+      operationId: getLogsByVehicle
+      parameters:
+      - name: vehicleId
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int64
+      responses:
+        "200":
+          description: Historial obtenido
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/MaintenanceLogResponse'
+        "404":
+          description: Vehículo no encontrado
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/MaintenanceLogResponse'
+      security:
+      - bearerAuth: []
+    post:
+      tags:
+      - Bitácoras de Mantenimiento
+      summary: Crear bitácora de mantenimiento
+      description: Registra un nuevo mantenimiento para un vehículo específico
+      operationId: createLog
+      parameters:
+      - name: vehicleId
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int64
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/MaintenanceLogRequest'
+        required: true
+      responses:
+        "400":
+          description: Datos inválidos
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/MaintenanceLogResponse'
+        "200":
+          description: Bitácora creada
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/MaintenanceLogResponse'
+        "404":
+          description: Vehículo no encontrado
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/MaintenanceLogResponse'
+      security:
+      - bearerAuth: []
+  /api/vehicles/{id}/transfer/request:
+    post:
+      tags:
+      - Vehículos y Transferencias
+      summary: Solicitar transferencia de vehículo
+      description: Inicia la transferencia de un vehículo hacia el correo del usuario
+        destino
+      operationId: requestTransfer
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int64
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties:
+                type: string
+        required: true
+      responses:
+        "200":
+          description: Solicitud de transferencia creada
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/TransferResponse'
+        "404":
+          description: Vehículo o usuario destino no encontrado
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/TransferResponse'
+      security:
+      - bearerAuth: []
+  /api/vehicles/{id}/photo:
+    post:
+      tags:
+      - Vehículos y Transferencias
+      summary: Subir foto de vehículo
+      description: Sube una fotografía principal para el vehículo
+      operationId: uploadVehiclePhoto
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int64
+      requestBody:
+        content:
+          multipart/form-data:
+            schema:
+              required:
+              - file
+              type: object
+              properties:
+                file:
+                  type: string
+                  format: binary
+      responses:
+        "200":
+          description: Foto actualizada
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/VehicleResponse'
+        "404":
+          description: Vehículo no encontrado
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/VehicleResponse'
+      security:
+      - bearerAuth: []
+  /api/vehicles/transfers/{transferId}/accept:
+    post:
+      tags:
+      - Vehículos y Transferencias
+      summary: Aceptar transferencia
+      description: Confirma la recepción del vehículo mediante el código de transferencia
+      operationId: acceptTransfer
+      parameters:
+      - name: transferId
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int64
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties:
+                type: string
+        required: true
+      responses:
+        "404":
+          description: Transferencia no encontrada
+          content:
+            '*/*':
+              schema:
+                type: object
+                additionalProperties:
+                  type: string
+        "400":
+          description: Código de transferencia inválido
+          content:
+            '*/*':
+              schema:
+                type: object
+                additionalProperties:
+                  type: string
+        "200":
+          description: Vehículo recibido correctamente
+          content:
+            '*/*':
+              schema:
+                type: object
+                additionalProperties:
+                  type: string
+      security:
+      - bearerAuth: []
+  /api/sessions/register:
+    post:
+      tags:
+      - Sesiones de Dispositivo
+      summary: Registrar o actualizar sesión
+      description: Registra un dispositivo o actualiza su actividad reciente
+      operationId: register
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/SessionRegisterRequest'
+        required: true
+      responses:
+        "200":
+          description: Sesión registrada
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/SessionResponse'
+        "400":
+          description: Datos de sesión inválidos
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/SessionResponse'
+      security:
+      - bearerAuth: []
+  /api/logs/{logId}/evidences:
+    post:
+      tags:
+      - Bitácoras de Mantenimiento
+      summary: Subir evidencia de mantenimiento
+      description: Adjunta una imagen de evidencia a una bitácora
+      operationId: uploadEvidence
+      parameters:
+      - name: logId
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int64
+      requestBody:
+        content:
+          multipart/form-data:
+            schema:
+              required:
+              - file
+              type: object
+              properties:
+                file:
+                  type: string
+                  format: binary
+      responses:
+        "404":
+          description: Bitácora no encontrada
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/MaintenanceLogResponse'
+        "400":
+          description: Archivo no válido
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/MaintenanceLogResponse'
+        "200":
+          description: Evidencia cargada
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/MaintenanceLogResponse'
+      security:
+      - bearerAuth: []
+  /api/auth/verify-email:
+    post:
+      tags:
+      - Autenticación
+      summary: Verificar correo electrónico
+      description: Valida el código enviado al correo para activar la cuenta
+      operationId: verifyEmail
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/VerifyEmailRequest'
+        required: true
+      responses:
+        "400":
+          description: Código inválido o expirado
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/AuthResponse'
+        "500":
+          description: Error interno del servidor
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/AuthResponse'
+        "200":
+          description: Correo verificado correctamente
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/AuthResponse'
+  /api/auth/reset-password:
+    post:
+      tags:
+      - Autenticación
+      summary: Restablecer contraseña
+      description: Actualiza la contraseña utilizando el código de recuperación enviado
+        al correo
+      operationId: resetPassword
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties:
+                type: string
+        required: true
+      responses:
+        "200":
+          description: Contraseña actualizada correctamente
+          content:
+            '*/*':
+              schema:
+                type: object
+                additionalProperties:
+                  type: string
+        "500":
+          description: Error interno del servidor
+          content:
+            '*/*':
+              schema:
+                type: object
+                additionalProperties:
+                  type: string
+        "400":
+          description: Código inválido o datos incorrectos
+          content:
+            '*/*':
+              schema:
+                type: object
+                additionalProperties:
+                  type: string
+  /api/auth/resend-code:
+    post:
+      tags:
+      - Autenticación
+      summary: Reenviar código de verificación
+      description: Envía un nuevo código de verificación al correo indicado
+      operationId: resendCode
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties:
+                type: string
+        required: true
+      responses:
+        "200":
+          description: Código enviado correctamente
+          content:
+            '*/*':
+              schema:
+                type: object
+                additionalProperties:
+                  type: string
+        "400":
+          description: Correo no válido o no encontrado
+          content:
+            '*/*':
+              schema:
+                type: object
+                additionalProperties:
+                  type: string
+        "500":
+          description: Error interno del servidor
+          content:
+            '*/*':
+              schema:
+                type: object
+                additionalProperties:
+                  type: string
+  /api/auth/register:
+    post:
+      tags:
+      - Autenticación
+      summary: Registrar usuario
+      description: Crea una cuenta nueva y envía el código de verificación al correo
+      operationId: register_1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/RegisterRequest'
+        required: true
+      responses:
+        "500":
+          description: Error interno del servidor
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/AuthResponse'
+        "200":
+          description: Usuario registrado
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/AuthResponse'
+        "400":
+          description: Datos de registro inválidos
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/AuthResponse'
+  /api/auth/login:
+    post:
+      tags:
+      - Autenticación
+      summary: Iniciar sesión
+      description: Autentica al usuario con correo y contraseña y devuelve tokens
+        JWT
+      operationId: login
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/AuthRequest'
+        required: true
+      responses:
+        "200":
+          description: Inicio de sesión exitoso
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/AuthResponse'
+        "400":
+          description: Credenciales inválidas o correo no verificado
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/AuthResponse'
+        "500":
+          description: Error interno del servidor
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/AuthResponse'
+  /api/auth/forgot-password:
+    post:
+      tags:
+      - Autenticación
+      summary: Solicitar recuperación de contraseña
+      description: Envía un código para restablecer la contraseña al correo del usuario
+      operationId: forgotPassword
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties:
+                type: string
+        required: true
+      responses:
+        "400":
+          description: Solicitud inválida
+          content:
+            '*/*':
+              schema:
+                type: object
+                additionalProperties:
+                  type: string
+        "500":
+          description: Error interno del servidor
+          content:
+            '*/*':
+              schema:
+                type: object
+                additionalProperties:
+                  type: string
+        "200":
+          description: Código enviado a tu correo
+          content:
+            '*/*':
+              schema:
+                type: object
+                additionalProperties:
+                  type: string
+        "404":
+          description: Usuario no encontrado
+          content:
+            '*/*':
+              schema:
+                type: object
+                additionalProperties:
+                  type: string
+  /catalog/{type}/search:
+    get:
+      tags:
+      - Catálogo Vehicular
+      summary: Buscar en catálogo
+      description: Busca coincidencias de marca y modelo dentro del catálogo
+      operationId: search
+      parameters:
+      - name: type
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: q
+        in: query
+        required: true
+        schema:
+          type: string
+      - name: limit
+        in: query
+        required: false
+        schema:
+          type: integer
+          format: int32
+          default: 30
+      responses:
+        "200":
+          description: Resultados de búsqueda obtenidos
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/MakeModelDto'
+        "400":
+          description: Consulta inválida
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/MakeModelDto'
+  /catalog/{type}/makes:
+    get:
+      tags:
+      - Catálogo Vehicular
+      summary: Listar marcas
+      description: Obtiene las marcas disponibles según el tipo de vehículo y filtro
+        opcional
+      operationId: makes
+      parameters:
+      - name: type
+        in: path
+        description: Tipo de vehículo (moto o carro)
+        required: true
+        schema:
+          type: string
+        example: moto
+      - name: q
+        in: query
+        description: Filtro de búsqueda
+        required: false
+        schema:
+          type: string
+          default: ""
+      responses:
+        "400":
+          description: Tipo de catálogo inválido
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  type: string
+        "200":
+          description: Marcas obtenidas correctamente
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  type: string
+  /catalog/{type}/makes/{make}/models:
+    get:
+      tags:
+      - Catálogo Vehicular
+      summary: Listar modelos por marca
+      description: Devuelve los modelos registrados para una marca y tipo de vehículo
+      operationId: models
+      parameters:
+      - name: type
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: make
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: q
+        in: query
+        required: false
+        schema:
+          type: string
+          default: ""
+      responses:
+        "200":
+          description: Modelos obtenidos correctamente
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  type: string
+        "400":
+          description: Parámetros inválidos
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  type: string
+  /catalog/{type}/makes/{make}/models/{model}/years:
+    get:
+      tags:
+      - Catálogo Vehicular
+      summary: Listar años disponibles
+      description: "Devuelve los años modelo asociados a una marca, modelo y generació\
+        n opcional"
+      operationId: years
+      parameters:
+      - name: type
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: make
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: model
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: generation
+        in: query
+        required: false
+        schema:
+          type: string
+      responses:
+        "200":
+          description: Años obtenidos correctamente
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  type: integer
+                  format: int32
+        "400":
+          description: Parámetros inválidos
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  type: integer
+                  format: int32
+  /catalog/{type}/makes/{make}/models/{model}/generations:
+    get:
+      tags:
+      - Catálogo Vehicular
+      summary: Listar generaciones
+      description: Obtiene las generaciones disponibles para un modelo específico
+      operationId: generations
+      parameters:
+      - name: type
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: make
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: model
+        in: path
+        required: true
+        schema:
+          type: string
+      responses:
+        "200":
+          description: Generaciones obtenidas correctamente
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/GenerationDto'
+        "400":
+          description: Parámetros inválidos
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/GenerationDto'
+  /api/vehicles/transfers/outgoing:
+    get:
+      tags:
+      - Vehículos y Transferencias
+      summary: Listar transferencias salientes
+      description: Obtiene las transferencias enviadas por el usuario actual
+      operationId: getOutgoingTransfers
+      responses:
+        "200":
+          description: Transferencias salientes obtenidas
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/TransferResponse'
+      security:
+      - bearerAuth: []
+  /api/vehicles/transfers/incoming:
+    get:
+      tags:
+      - Vehículos y Transferencias
+      summary: Listar transferencias entrantes
+      description: Obtiene las transferencias pendientes de aceptación para el usuario
+        actual
+      operationId: getIncomingTransfers
+      responses:
+        "200":
+          description: Transferencias entrantes obtenidas
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/TransferResponse'
+      security:
+      - bearerAuth: []
+  /api/sessions:
+    get:
+      tags:
+      - Sesiones de Dispositivo
+      summary: Listar sesiones activas
+      description: Obtiene las sesiones registradas para el usuario autenticado
+      operationId: list
+      parameters:
+      - name: currentDeviceId
+        in: query
+        required: false
+        schema:
+          type: string
+      responses:
+        "200":
+          description: Sesiones obtenidas
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/SessionResponse'
+      security:
+      - bearerAuth: []
+  /api/vehicles/transfers/{transferId}:
+    delete:
+      tags:
+      - Vehículos y Transferencias
+      summary: Cancelar transferencia
+      description: Cancela una transferencia pendiente por su ID
+      operationId: cancelTransfer
+      parameters:
+      - name: transferId
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int64
+      responses:
+        "404":
+          description: Transferencia no encontrada
+        "204":
+          description: Transferencia cancelada
+      security:
+      - bearerAuth: []
+  /api/sessions/{sessionId}:
+    delete:
+      tags:
+      - Sesiones de Dispositivo
+      summary: Revocar sesión
+      description: Cierra o revoca una sesión activa por su ID
+      operationId: revoke
+      parameters:
+      - name: sessionId
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int64
+      responses:
+        "204":
+          description: Sesión revocada
+        "404":
+          description: Sesión no encontrada
+      security:
+      - bearerAuth: []
+components:
+  schemas:
+    VehicleRequest:
+      required:
+      - make
+      - mileage
+      - model
+      - type
+      - year
+      type: object
+      properties:
+        type:
+          type: string
+          description: Tipo de vehículo
+          example: Moto
+          enum:
+          - Moto
+          - Carro
+        make:
+          type: string
+          description: Marca del fabricante
+          example: Italika
+        model:
+          type: string
+          description: Modelo del vehículo
+          example: FT200
+        year:
+          minimum: 1950
+          type: integer
+          description: Año del vehículo
+          format: int32
+          example: 2024
+        mileage:
+          minimum: 0
+          type: integer
+          description: Kilometraje actual
+          format: int32
+          example: 3000
+        generation:
+          type: string
+          description: Generación del vehículo (solo aplica cuando type = Carro)
+          example: 2.0T ES
+      description: Datos de entrada para registrar o actualizar un vehículo
+    VehicleResponse:
+      type: object
+      properties:
+        id:
+          type: integer
+          description: ID único del vehículo
+          format: int64
+          example: 1
+        type:
+          type: string
+          description: Tipo de vehículo
+          example: Moto
+        make:
+          type: string
+          description: Marca del vehículo
+          example: Italika
+        model:
+          type: string
+          description: Modelo del vehículo
+          example: FT200
+        year:
+          type: integer
+          description: Año del vehículo
+          format: int32
+          example: 2024
+        mileage:
+          type: integer
+          description: Kilometraje actual
+          format: int32
+          example: 3000
+        generation:
+          type: string
+          description: Generación del vehículo (cuando es Carro)
+          example: 2.0T ES
+        photoUrl:
+          type: string
+          description: URL de la fotografía del vehículo
+          example: /uploads/vehicle-1.jpg
+      description: Información del vehículo registrado en MotorLog
+    MaintenanceLogRequest:
+      required:
+      - category
+      - date
+      - mileage
+      - title
+      type: object
+      properties:
+        category:
+          type: string
+          description: Categoría del mantenimiento
+          example: PREVENTIVO
+          enum:
+          - PREVENTIVO
+          - CORRECTIVO
+          - MODIFICACION
+        title:
+          maxLength: 120
+          minLength: 3
+          type: string
+          description: Título breve del servicio realizado
+          example: Cambio de aceite sintético y filtro
+        mileage:
+          minimum: 0
+          type: integer
+          description: Kilometraje del vehículo al realizar el servicio
+          format: int32
+          example: 3250
+        description:
+          type: string
+          description: Descripción detallada del trabajo
+          example: Se reemplazó aceite 10W-40 y filtro original
+        partNumbers:
+          type: string
+          description: Números de parte de las refacciones
+          example: "CASTROL-10W40, FIL-200"
+        compatibility:
+          type: string
+          description: Compatibilidad de las piezas
+          example: Italika FT200 2020-2026
+        provider:
+          type: string
+          description: Proveedor o refaccionaria
+          example: Refaccionaria MotoPartes Tuxtla
+        wiringDetails:
+          type: string
+          description: Detalles de cableado o conexiones eléctricas
+          example: Relevador conectado a ignición +12V
+        cost:
+          minimum: 0
+          type: number
+          description: Costo total del servicio en MXN
+          format: double
+          example: 850.0
+        mechanicName:
+          type: string
+          description: Nombre del taller o mecánico
+          example: Taller Central
+        mechanicRating:
+          maximum: 5
+          minimum: 1
+          type: integer
+          description: Calificación del servicio (1 a 5)
+          format: int32
+          example: 5
+        date:
+          type: string
+          description: Fecha en que se realizó el servicio
+          format: date
+          example: 2026-12-04
+        keepEvidenceUrls:
+          type: array
+          description: URLs de evidencias fotográficas que se conservan al editar
+          items:
+            type: string
+            description: URLs de evidencias fotográficas que se conservan al editar
+      description: Datos de entrada para crear o editar una bitácora de mantenimiento
+    MaintenanceLogResponse:
+      type: object
+      properties:
+        id:
+          type: integer
+          description: ID único de la bitácora
+          format: int64
+          example: 10
+        vehicleId:
+          type: integer
+          description: ID del vehículo asociado
+          format: int64
+          example: 1
+        category:
+          type: string
+          description: Categoría del mantenimiento
+          example: PREVENTIVO
+        title:
+          type: string
+          description: Título del mantenimiento
+          example: Cambio de aceite sintético y filtro
+        mileage:
+          type: integer
+          description: Kilometraje registrado
+          format: int32
+          example: 3250
+        description:
+          type: string
+          description: Descripción del trabajo realizado
+          example: Se reemplazó aceite 10W-40
+        partNumbers:
+          type: string
+          description: Números de parte utilizados
+          example: CASTROL-10W40
+        compatibility:
+          type: string
+          description: Compatibilidad de piezas
+          example: Italika FT200
+        provider:
+          type: string
+          description: Proveedor
+          example: Refaccionaria MotoPartes
+        wiringDetails:
+          type: string
+          description: Detalles de cableado
+          example: Cableado directo con fusible 15A
+        cost:
+          type: number
+          description: Costo total en MXN
+          format: double
+          example: 850.0
+        mechanicName:
+          type: string
+          description: Nombre del mecánico
+          example: Taller Central
+        mechanicRating:
+          type: integer
+          description: Calificación del mecánico (1-5)
+          format: int32
+          example: 5
+        date:
+          type: string
+          description: Fecha del mantenimiento
+          format: date
+          example: 2026-12-04
+        evidenceUrls:
+          type: array
+          description: Lista de URLs de imágenes de evidencia
+          items:
+            type: string
+            description: Lista de URLs de imágenes de evidencia
+        createdAt:
+          type: string
+          description: Fecha y hora de creación del registro
+          format: date-time
+      description: Detalle completo de una bitácora de mantenimiento registrada
+    TransferResponse:
+      type: object
+      properties:
+        id:
+          type: integer
+          description: ID único de la transferencia
+          format: int64
+          example: 7
+        vehicleId:
+          type: integer
+          description: ID del vehículo transferido
+          format: int64
+          example: 1
+        vehicleLabel:
+          type: string
+          description: Etiqueta descriptiva del vehículo
+          example: Italika FT200
+        vehicleYear:
+          type: integer
+          description: Año del vehículo
+          format: int32
+          example: 2024
+        fromUserName:
+          type: string
+          description: Nombre del propietario que envía
+          example: Miguel Ángel Alavazarez Hernández
+        fromUserEmail:
+          type: string
+          description: Correo del propietario que envía
+          example: alavazarez2004@gmail.com
+        toUserEmail:
+          type: string
+          description: Correo del destinatario que recibe
+          example: receptor@ejemplo.com
+        status:
+          type: string
+          description: Estado actual de la transferencia
+          example: PENDING
+          enum:
+          - PENDING
+          - ACCEPTED
+          - CANCELLED
+      description: Información de una solicitud o historial de transferencia de vehículo
+    SessionRegisterRequest:
+      required:
+      - deviceId
+      - deviceName
+      type: object
+      properties:
+        deviceId:
+          type: string
+        deviceName:
+          type: string
+        osVersion:
+          type: string
+    SessionResponse:
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int64
+        deviceId:
+          type: string
+        deviceName:
+          type: string
+        osVersion:
+          type: string
+        lastActiveAt:
+          type: string
+          format: date-time
+        currentDevice:
+          type: boolean
+    VerifyEmailRequest:
+      required:
+      - code
+      - email
+      type: object
+      properties:
+        email:
+          type: string
+        code:
+          type: string
+    AuthResponse:
+      type: object
+      properties:
+        token:
+          type: string
+          description: Token JWT de acceso (Bearer)
+          example: eyJhbGciOiJIUzI1NiJ9...
+        refreshToken:
+          type: string
+          description: Token para refrescar la sesión
+          example: eyJhbGciOiJIUzI1NiJ9...
+        fullName:
+          type: string
+          description: Nombre completo del usuario
+          example: Miguel Ángel Alavazarez Hernández
+        email:
+          type: string
+          description: Correo electrónico del usuario
+          example: alavazarez2004@gmail.com
+      description: Respuesta de autenticación con tokens JWT y datos del usuario
+    RegisterRequest:
+      required:
+      - email
+      - fullName
+      - password
+      type: object
+      properties:
+        fullName:
+          pattern: "^[a-zA-ZáéíóúÁÉÍÓÚñÑüÜ\\s]+$"
+          type: string
+        email:
+          pattern: "^[a-zA-Z0-9]+(?:\\.[a-zA-Z0-9]+)*@[a-zA-Z0-9]+(?:\\.[a-zA-Z0-9]+)+$"
+          type: string
+        password:
+          maxLength: 2147483647
+          minLength: 6
+          type: string
+    AuthRequest:
+      required:
+      - email
+      - password
+      type: object
+      properties:
+        email:
+          type: string
+          description: Correo electrónico registrado del usuario
+          example: alavazarez2004@gmail.com
+        password:
+          type: string
+          description: Contraseña del usuario
+          example: MiClaveSegura123!
+      description: Credenciales de acceso para iniciar sesión en MotorLog
+    MakeModelDto:
+      type: object
+      properties:
+        make:
+          type: string
+        model:
+          type: string
+    GenerationDto:
+      type: object
+      properties:
+        name:
+          type: string
+        yearFrom:
+          type: integer
+          format: int32
+        yearTo:
+          type: integer
+          format: int32
+  securitySchemes:
+    bearerAuth:
+      type: http
+      description: Autenticación mediante token JWT
+      in: header
+      scheme: bearer
+      bearerFormat: JWT

@@ -36,4 +36,25 @@ public class EmailService {
         );
         mailSender.send(message);
     }
+
+    public void sendTransferAuthorizationCode(
+            String sellerEmail,
+            String sellerName,
+            String buyerEmail,
+            String vehicleLabel,
+            String code
+    ) {
+        SimpleMailMessage message = new SimpleMailMessage();
+        message.setFrom(fromEmail);
+        message.setTo(sellerEmail);
+        message.setSubject("MotorLog - Código de autorización para transferir " + vehicleLabel + ": " + code);
+        message.setText(
+            "Hola " + sellerName + ",\n\n" +
+            "Has iniciado la transferencia de tu vehículo " + vehicleLabel + " hacia la cuenta " + buyerEmail + ".\n\n" +
+            "Entrega este código de 6 dígitos al comprador ÚNICAMENTE cuando desees confirmar el traspaso:\n\n" +
+            "    " + code + "\n\n" +
+            "El código expira en 15 minutos. Si no iniciaste esta transferencia, ignora este mensaje."
+        );
+        mailSender.send(message);
+    }
 }
