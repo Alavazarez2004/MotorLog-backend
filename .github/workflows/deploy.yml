@@ -18,11 +18,11 @@ jobs:
       - name: Descargar código fuente
         uses: actions/checkout@v4
 
-      - name: Configurar Java 25 y caché de Maven
+      - name: Configurar Java 17 y caché de Maven
         uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: "25"
+          java-version: "17"
           cache: maven
 
       - name: Dar permisos de ejecución a Maven Wrapper
@@ -65,10 +65,11 @@ jobs:
 
       - name: Reiniciar servicio MotorLog en EC2
         run: |
-          ssh -i ~/.ssh/id_rsa "${{ secrets.EC2_USER }}@${{ secrets.EC2_HOST }}" << 'EOF'
-            pkill -f "\.jar" || true
-            JAR_FILE=$(ls -t /home/ubuntu/*.jar | head -n 1)
-            nohup java -jar "$JAR_FILE" --spring.profiles.active=prod > /home/ubuntu/motorlog.log 2>&1 &
-            sleep 5
-            tail -n 20 /home/ubuntu/motorlog.log
+          ssh -o StrictHostKeyChecking=no -i ~/.ssh/id_rsa "${{ secrets.EC2_USER }}@${{ secrets.EC2_HOST }}" << 'EOF'
+            pkill -f "motorlog_backend.*\.jar" || true
+            sleep 2
+            JAR_FILE=$(ls -t /home/ubuntu/motorlog_backend*.jar | head -n 1)
+            setsid java -jar "$JAR_FILE" --spring.profiles.active=prod > /home/ubuntu/motorlog.log 2>&1 < /dev/null &
+            sleep 10
+            tail -n 30 /home/ubuntu/motorlog.log
           EOF
